@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goldline I Tech Solutions — Original IT supplies since 1993</title>
+<meta name="description" content="Authorised distributor of original HP, Canon, Brother, Xerox, Samsung, Microsoft and Seagate products. Mumbai, since 1993.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F1EEE6; --paper-2:#E7E2D6; --ink:#121212; --mute:#6B675E;
+    --gold:#B8912E; --rule:#121212;
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+    --sans:"Archivo", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1360px;margin:0 auto;padding:0 28px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+
+  /* Doc strip */
+  .strip{border-bottom:1px solid var(--rule)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .strip span{padding:9px 0;border-right:1px solid var(--rule);padding-left:12px}
+  .strip span:first-child{padding-left:0}
+  .strip span:last-child{border-right:0;text-align:right}
+
+  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px}
+  .logo{font-stretch:62%;font-weight:800;font-size:30px;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:baseline;gap:10px}
+  .logo i{font-style:normal;width:12px;height:12px;background:var(--gold);display:inline-block;transform:translateY(-2px)}
+  nav ul{list-style:none;display:flex;gap:28px}
+  nav a{text-decoration:none}
+  nav a:hover{text-decoration:underline;text-underline-offset:4px}
+  .btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:12px 18px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--ink)}
+  .btn:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+  .btn.ghost{background:transparent;color:var(--ink)}
+
+  /* Hero */
+  .hero{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .hero .wrap{display:grid;grid-template-columns:1fr 340px;min-height:72vh}
+  .hero-main{padding:56px 40px 48px 0;border-right:1px solid var(--rule);display:flex;flex-direction:column;justify-content:space-between}
+  .hero h1{font-stretch:62%;font-weight:850;font-size:clamp(64px,11.5vw,184px);line-height:.84;letter-spacing:-.02em;text-transform:uppercase}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:48px;flex-wrap:wrap}
+  .hero-foot p{max-width:520px;font-size:19px}
+  .hero-side{display:flex;flex-direction:column}
+  .spec{padding:18px 0 18px 24px;border-bottom:1px solid var(--rule)}
+  .spec:last-child{border-bottom:0;flex:1;display:flex;flex-direction:column;justify-content:flex-end}
+  .spec b{display:block;font-stretch:62%;font-weight:800;font-size:64px;line-height:1}
+  .spec .mono{color:var(--mute)}
+  .stamp{border:2px solid var(--ink);padding:14px;transform:rotate(-3deg);text-align:center;font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.08em;max-width:240px}
+  .stamp strong{display:block;font-family:var(--sans);font-stretch:70%;font-size:30px;letter-spacing:0}
+
+  /* Sections */
+  section{border-bottom:1px solid var(--rule)}
+  .sec{display:grid;grid-template-columns:220px 1fr}
+  .sec-label{padding:28px 24px 28px 0;border-right:1px solid var(--rule)}
+  .sec-label .num{font-stretch:62%;font-weight:800;font-size:56px;line-height:1;display:block;margin-bottom:6px}
+  .sec-body{padding:28px 0 48px 40px;min-width:0}
+  h2{font-stretch:70%;font-weight:800;font-size:clamp(36px,5vw,68px);line-height:.95;text-transform:uppercase;letter-spacing:-.01em;max-width:16ch}
+  .lede{font-size:20px;max-width:62ch;margin-top:20px}
+
+  /* Policy */
+  .policy{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--rule)}
+  .policy div{padding:22px 20px 22px 0;border-right:1px solid var(--rule)}
+  .policy div+div{padding-left:20px}
+  .policy div:last-child{border-right:0}
+  .policy s{font-stretch:62%;font-weight:800;font-size:44px;text-transform:uppercase;text-decoration-thickness:4px;text-decoration-color:var(--gold);display:block;line-height:1;margin:10px 0}
+  .policy p{color:var(--mute);font-size:15px}
+
+  /* Table */
+  table{width:100%;border-collapse:collapse;margin-top:36px}
+  th,td{text-align:left;padding:16px 12px 16px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+  th{font-family:var(--mono);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);border-bottom:2px solid var(--rule)}
+  td.code{font-family:var(--mono);font-size:13px;width:80px}
+  td.cat{font-stretch:75%;font-weight:700;font-size:24px;text-transform:uppercase;line-height:1.1;width:32%}
+  td.stock{font-family:var(--mono);font-size:12px;text-transform:uppercase;white-space:nowrap}
+  td.stock::before{content:"";display:inline-block;width:8px;height:8px;background:var(--gold);margin-right:8px}
+  tr:hover td{background:var(--paper-2)}
+
+  /* Brands */
+  .brands{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:36px;border-left:1px solid var(--rule);border-top:1px solid var(--rule)}
+  .brands div{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);aspect-ratio:2/1;display:flex;flex-direction:column;justify-content:space-between;padding:16px}
+  .brands b{font-stretch:80%;font-weight:700;font-size:32px}
+  .brands div:last-child{background:var(--ink);color:var(--paper)}
+
+  /* Timeline */
+  .years{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:2px solid var(--rule)}
+  .years div{padding:18px 18px 0 0}
+  .years b{font-stretch:62%;font-weight:800;font-size:48px;display:block;line-height:1}
+
+  /* Form */
+  form{margin-top:36px;display:grid;grid-template-columns:repeat(2,1fr);border-top:2px solid var(--rule)}
+  label{display:block;padding:14px 20px 14px 0;border-bottom:1px solid var(--rule)}
+  label:nth-child(even){padding-left:20px;border-left:1px solid var(--rule)}
+  label.full{grid-column:1/-1;padding-left:0;border-left:0}
+  input,select,textarea{display:block;width:100%;background:transparent;border:0;font:inherit;font-size:20px;padding:6px 0;outline:none;color:var(--ink)}
+  textarea{min-height:90px;resize:vertical}
+  input:focus,select:focus,textarea:focus{background:var(--paper-2)}
+  .form-foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding-top:20px;gap:16px;flex-wrap:wrap}
+
+  footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;padding-top:40px;padding-bottom:40px}
+  footer .big{font-stretch:62%;font-weight:850;font-size:clamp(60px,12vw,200px);line-height:.8;text-transform:uppercase;border-top:1px solid var(--rule);padding:24px 28px 12px;max-width:1360px;margin:0 auto;overflow:hidden;white-space:nowrap}
+  footer p{font-size:15px}
+
+  @media (max-width:960px){
+    .hero .wrap{grid-template-columns:1fr}
+    .hero-main{border-right:0;padding-right:0}
+    .hero-side{border-top:1px solid var(--rule);flex-direction:row;flex-wrap:wrap}
+    .spec{flex:1 1 50%;padding-left:0}
+    .sec{grid-template-columns:1fr}
+    .sec-label{border-right:0;border-bottom:1px solid var(--rule);display:flex;gap:16px;align-items:baseline}
+    .sec-body{padding-left:0}
+    .policy,.years{grid-template-columns:1fr 1fr}
+    .brands{grid-template-columns:repeat(2,minmax(0,1fr))}
+    nav ul{display:none}
+    .strip .wrap{grid-template-columns:1fr 1fr}
+    .strip span:nth-child(n+3){display:none}
+    footer .wrap{grid-template-columns:1fr 1fr}
+    td.code,th.code{display:none}
+  }
+  @media (max-width:600px){
+    form{grid-template-columns:1fr}
+    label:nth-child(even){padding-left:0;border-left:0}
+    .policy{grid-template-columns:1fr}
+    .policy div,.policy div+div{border-right:0;padding-left:0;border-bottom:1px solid var(--rule)}
+    td.brands-col,th.brands-col{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="strip mono"><div class="wrap">
+  <span>Doc. GL-1993</span><span>Rev. 2026</span><span>Tardeo, Mumbai 400034</span><span>Authorised distributor</span>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#">GOLDLINE <i></i></a>
+  <nav><ul class="mono">
+    <li><a href="#policy">Policy</a></li>
+    <li><a href="#range">Range</a></li>
+    <li><a href="#brands">Brands</a></li>
+    <li><a href="#record">Record</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn" href="#quote">Request a quote</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="hero-main">
+    <h1>Original<br>IT supplies.<br><em>Nothing</em> else.</h1>
+    <div class="hero-foot">
+      <p>Goldline is an authorised distributor of printers, cartridges, computers, storage and licences for offices across Mumbai and India, supplying businesses since 1993.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="#quote">Bulk quote</a>
+        <a class="btn ghost" href="#range">View the range</a>
+      </div>
+    </div>
+  </div>
+  <aside class="hero-side">
+    <div class="spec"><span class="mono">Established</span><b>1993</b></div>
+    <div class="spec"><span class="mono">Offices</span><b>03</b></div>
+    <div class="spec"><span class="mono">Godowns, ready stock</span><b>04</b></div>
+    <div class="spec"><div class="stamp">Certified<strong>100% OEM</strong>No compatibles</div></div>
+  </aside>
+</div></section>
+
+<section id="policy"><div class="wrap sec">
+  <div class="sec-label"><span class="num">01</span><span class="mono">Supply policy</span></div>
+  <div class="sec-body">
+    <h2>We sell originals. Only originals.</h2>
+    <p class="lede">Every unit we ship comes from the manufacturer and is covered by both Goldline and the OEM's warranty. For thirty years we have refused to stock the three things that cause most office printing problems.</p>
+    <div class="policy">
+      <div><span class="mono">Excluded — A</span><s>Compatibles</s><p>Third-party cartridges that clog heads and void printer warranties.</p></div>
+      <div><span class="mono">Excluded — B</span><s>Refills</s><p>Re-inked cartridges with unpredictable yield and print quality.</p></div>
+      <div><span class="mono">Excluded — C</span><s>Refurbished</s><p>Reconditioned hardware sold without a full manufacturer warranty.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="range"><div class="wrap sec">
+  <div class="sec-label"><span class="num">02</span><span class="mono">Product range</span></div>
+  <div class="sec-body">
+    <h2>The range, itemised.</h2>
+    <table>
+      <thead><tr><th class="code">Code</th><th>Category</th><th class="brands-col">Brands</th><th>Availability</th></tr></thead>
+      <tbody>
+        <tr><td class="code">GL-01</td><td class="cat">Printers &amp; MFPs</td><td class="brands-col">HP, Canon, Brother, Xerox, Epson</td><td class="stock">Ex-stock</td></tr>
+        <tr><td class="code">GL-02</td><td class="cat">Toner cartridges</td><td class="brands-col">HP, Canon, Brother, Xerox</td><td class="stock">Ex-stock</td></tr>
+        <tr><td class="code">GL-03</td><td class="cat">Ink cartridges</td><td class="brands-col">HP, Canon, Epson, Brother</td><td class="stock">Ex-stock</td></tr>
+        <tr><td class="code">GL-04</td><td class="cat">Laptops &amp; desktops</td><td class="brands-col">HP, Dell, Lenovo</td><td class="stock">On order</td></tr>
+        <tr><td class="code">GL-05</td><td class="cat">Storage &amp; media</td><td class="brands-col">Seagate drives, pen drives, memory cards</td><td class="stock">Ex-stock</td></tr>
+        <tr><td class="code">GL-06</td><td class="cat">Bags &amp; accessories</td><td class="brands-col">Targus laptop bags, backpacks, desk accessories</td><td class="stock">Ex-stock</td></tr>
+        <tr><td class="code">GL-07</td><td class="cat">Copier &amp; specialty paper</td><td class="brands-col">Copier, inkjet and specialty stock</td><td class="stock">Ex-stock</td></tr>
+        <tr><td class="code">GL-08</td><td class="cat">Software licences</td><td class="brands-col">Microsoft Windows, Office &amp; OS licences</td><td class="stock">Same day</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section id="brands"><div class="wrap sec">
+  <div class="sec-label"><span class="num">03</span><span class="mono">Authorisations</span></div>
+  <div class="sec-body">
+    <h2>Authorised by the makers.</h2>
+    <div class="brands">
+      <div><span class="mono">Auth. 01</span><b>HP</b></div>
+      <div><span class="mono">Auth. 02</span><b>Canon</b></div>
+      <div><span class="mono">Auth. 03</span><b>Brother</b></div>
+      <div><span class="mono">Auth. 04</span><b>Xerox</b></div>
+      <div><span class="mono">Auth. 05</span><b>Samsung</b></div>
+      <div><span class="mono">Auth. 06</span><b>Microsoft</b></div>
+      <div><span class="mono">Auth. 07</span><b>Seagate</b></div>
+      <div><span class="mono">Ask us</span><b>+ more →</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="record"><div class="wrap sec">
+  <div class="sec-label"><span class="num">04</span><span class="mono">Track record</span></div>
+  <div class="sec-body">
+    <h2>Thirty-three years on the books.</h2>
+    <p class="lede">We earn our clients' respect and loyalty through honest, fair and transparent dealing with customers, employees, vendors and principals. Most of our accounts have been with us for years.</p>
+    <div class="years">
+      <div><b>1993</b><span class="mono">Founded in Mumbai</span></div>
+      <div><b>7+</b><span class="mono">OEM authorisations</span></div>
+      <div><b>3 / 4</b><span class="mono">Offices / godowns</span></div>
+      <div><b>0</b><span class="mono">Compatibles sold, ever</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="quote"><div class="wrap sec">
+  <div class="sec-label"><span class="num">05</span><span class="mono">Requisition</span></div>
+  <div class="sec-body">
+    <h2>Send us your requirement.</h2>
+    <p class="lede">List what you need: model numbers, quantities, delivery address. We reply with pricing and availability within one working day.</p>
+    <form action="mailto:enquiry@goldline.in" method="post" enctype="text/plain">
+      <label><span class="mono">Name</span><input name="name" required></label>
+      <label><span class="mono">Company</span><input name="company"></label>
+      <label><span class="mono">Phone</span><input name="phone" type="tel"></label>
+      <label><span class="mono">Category</span>
+        <select name="category"><option>Toner &amp; ink</option><option>Printers</option><option>Laptops &amp; desktops</option><option>Storage</option><option>Paper</option><option>Licences</option><option>Multiple</option></select></label>
+      <label class="full"><span class="mono">Items &amp; quantities</span><textarea name="items" placeholder="e.g. HP 88A toner × 40, Canon LBP2900 × 2"></textarea></label>
+      <div class="form-foot"><span class="mono">Ref. auto-assigned on receipt</span><button class="btn" type="submit">Submit requisition →</button></div>
+    </form>
+  </div>
+</div></section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div><span class="mono">Registered office</span><p style="margin-top:8px">Goldline I Tech Solutions Pvt. Ltd.<br>Arun Chambers, Basement No. 17<br>Tardeo, Mumbai Central (W)<br>Mumbai 400034</p></div>
+    <div><span class="mono">Telephone</span><p style="margin-top:8px"><a href="tel:+912242131000">022 4213 1000</a><br><a href="tel:+919029367707">+91 90293 67707</a></p></div>
+    <div><span class="mono">Email</span><p style="margin-top:8px"><a href="mailto:enquiry@goldline.in">enquiry@goldline.in</a></p></div>
+    <div><span class="mono">Hours</span><p style="margin-top:8px">Mon–Sat<br>10:00–19:00</p></div>
+  </div>
+  <div class="big">Goldline — 1993</div>
+</footer>
+
+</body>
+</html>

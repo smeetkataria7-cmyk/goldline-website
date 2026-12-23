@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goldline — Ready stock. Four godowns. Same-day dispatch.</title>
+<meta name="description" content="Original printers, cartridges and IT supplies shipped from four Mumbai godowns. Authorised distributor since 1993.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{--kraft:#C8A274;--kraft-d:#A9824F;--kraft-l:#DCC09A;--ink:#1A1714;--label:#FBF8F1;--orange:#FF5A1F;--tape:rgba(240,225,190,.75);
+        --st:"Saira Stencil One",sans-serif;--c:"Barlow Condensed",sans-serif;--b:"Barlow",sans-serif;--m:"Space Mono",monospace}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:clip}
+  body{font-family:var(--b);color:var(--ink);font-size:17px;line-height:1.5;
+    background-color:var(--kraft);
+    background-image:
+      repeating-linear-gradient(90deg,rgba(0,0,0,.035) 0 2px,transparent 2px 9px),
+      radial-gradient(rgba(80,50,20,.12) 1px,transparent 1.2px);
+    background-size:auto,5px 5px}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+  .m{font-family:var(--m);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+
+  /* Hazard bar */
+  .hazard{height:12px;background:repeating-linear-gradient(-45deg,var(--ink) 0 14px,var(--orange) 14px 28px)}
+
+  header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+  .logo{font-family:var(--st);font-size:34px;letter-spacing:.02em;line-height:1}
+  .logo small{display:block;font-family:var(--m);font-size:10px;letter-spacing:.2em}
+  nav{display:flex;gap:6px}
+  nav a{font-family:var(--c);font-weight:700;text-transform:uppercase;font-size:17px;padding:6px 12px;border:2px solid transparent}
+  nav a:hover{border-color:var(--ink)}
+  .btn{display:inline-block;font-family:var(--c);font-weight:800;text-transform:uppercase;letter-spacing:.03em;font-size:19px;padding:12px 22px;background:var(--orange);color:var(--ink);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:.12s}
+  .btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+  .btn.dark{background:var(--ink);color:var(--label)}
+
+  /* Hero */
+  .hero{padding:40px 0 80px}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+  .hero h1{font-family:var(--st);font-weight:400;font-size:clamp(64px,9.5vw,148px);line-height:.88;text-transform:uppercase}
+  .hero h1 span{color:var(--label);-webkit-text-stroke:2px var(--ink);text-shadow:5px 5px 0 var(--ink)}
+  .hero p{font-size:21px;max-width:520px;margin:24px 0 32px;font-weight:500}
+  .hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+
+  /* Shipping label */
+  .label{background:var(--label);border:3px solid var(--ink);position:relative;transform:rotate(2.5deg);box-shadow:10px 12px 0 rgba(26,23,20,.25)}
+  .label::before,.label::after{content:"";position:absolute;width:130px;height:34px;background:var(--tape);top:-16px;transform:rotate(-8deg);left:-30px;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+  .label::after{left:auto;right:-30px;transform:rotate(9deg)}
+  .lrow{display:grid;grid-template-columns:1fr 1fr;border-bottom:2px solid var(--ink)}
+  .lrow > div{padding:12px 14px}
+  .lrow > div + div{border-left:2px solid var(--ink)}
+  .lrow .v{font-family:var(--c);font-weight:700;font-size:22px;line-height:1.1;text-transform:uppercase}
+  .lbig{padding:14px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:center}
+  .lbig .v{font-family:var(--st);font-size:56px;line-height:1}
+  .lbig .badge{background:var(--ink);color:var(--label);font-family:var(--c);font-weight:800;font-size:20px;padding:6px 12px;text-transform:uppercase}
+  .barcode{height:70px;margin:14px;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 5px,var(--ink) 5px 6px,transparent 6px 10px,var(--ink) 10px 14px,transparent 14px 16px,var(--ink) 16px 17px,transparent 17px 21px)}
+  .lfoot{display:flex;justify-content:space-between;padding:0 14px 12px}
+  .fragile{position:absolute;right:-24px;bottom:-30px;background:var(--orange);border:3px solid var(--ink);padding:8px 14px;font-family:var(--st);font-size:22px;transform:rotate(-10deg)}
+
+  /* Ticker */
+  .ticker{background:var(--ink);color:var(--label);border-top:3px solid var(--ink);overflow:hidden}
+  .ticker .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .ticker div > div{padding:22px 18px;border-right:1px dashed rgba(251,248,241,.35)}
+  .ticker div > div:last-child{border-right:0}
+  .ticker b{font-family:var(--st);font-size:58px;line-height:1;color:var(--orange);display:block;font-weight:400}
+
+  /* Sections */
+  section.blk{padding:96px 0}
+  .sh{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+  h2{font-family:var(--st);font-weight:400;text-transform:uppercase;font-size:clamp(48px,6.5vw,96px);line-height:.9}
+  .sh p{max-width:420px;font-weight:500}
+
+  /* Aisles */
+  .aisles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .aisle{background:var(--label);border:3px solid var(--ink);display:flex;flex-direction:column}
+  .aisle .top{background:var(--ink);color:var(--label);display:flex;justify-content:space-between;align-items:center;padding:8px 12px}
+  .aisle .top b{font-family:var(--st);font-size:34px;font-weight:400;color:var(--orange);line-height:1}
+  .aisle .body{padding:16px 14px;flex:1}
+  .aisle h3{font-family:var(--c);font-weight:800;font-size:30px;text-transform:uppercase;line-height:1;margin-bottom:8px}
+  .aisle .foot{border-top:2px dashed var(--ink);padding:10px 14px;display:flex;justify-content:space-between}
+  .aisle .foot .ok{color:#1F7A3A;font-weight:700}
+  .aisle:hover{transform:translateY(-4px);box-shadow:6px 8px 0 var(--ink)}
+  .aisle{transition:.15s}
+
+  /* Conveyor */
+  .conv{background:var(--kraft-l);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative;gap:20px}
+  .steps::before{content:"";position:absolute;left:0;right:0;top:44px;height:14px;background:repeating-linear-gradient(90deg,var(--ink) 0 18px,transparent 18px 30px);opacity:.85}
+  .step{position:relative;padding-top:0}
+  .box{width:88px;height:88px;background:var(--kraft);border:3px solid var(--ink);display:grid;place-items:center;font-family:var(--st);font-size:40px;position:relative;box-shadow:4px 4px 0 var(--ink)}
+  .box::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:14px;transform:translateX(-50%);background:var(--tape)}
+  .box span{position:relative;z-index:1}
+  .step h3{font-family:var(--c);font-weight:800;font-size:30px;text-transform:uppercase;margin:22px 0 6px}
+
+  /* Policy */
+  .policy .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .crate{border:3px solid var(--ink);background:var(--label);padding:28px;position:relative}
+  .crate .stamp{display:inline-block;border:4px solid var(--orange);color:var(--orange);font-family:var(--st);font-size:44px;padding:4px 18px;transform:rotate(-6deg);margin-bottom:20px}
+  .crate ul{list-style:none}
+  .crate li{font-family:var(--c);font-weight:700;font-size:28px;text-transform:uppercase;padding:10px 0;border-top:2px solid var(--ink);display:flex;justify-content:space-between}
+  .crate li em{font-style:normal;font-family:var(--m);font-size:13px;color:var(--orange);align-self:center}
+
+  /* Quote */
+  .quote{background:var(--ink);color:var(--label)}
+  .quote h2{color:var(--label)}
+  .qform{display:grid;grid-template-columns:1.2fr 1fr;gap:32px}
+  .checks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .checks label{border:2px solid var(--label);padding:14px;cursor:pointer;font-family:var(--c);font-weight:700;font-size:22px;text-transform:uppercase;display:flex;gap:10px;align-items:center}
+  .checks input{accent-color:var(--orange);width:20px;height:20px}
+  .checks label:has(input:checked){background:var(--orange);color:var(--ink);border-color:var(--orange)}
+  .fields{display:flex;flex-direction:column;gap:12px}
+  .fields input,.fields textarea{background:transparent;border:0;border-bottom:2px solid var(--label);color:var(--label);font:inherit;font-size:19px;padding:10px 0;outline:none}
+  .fields input::placeholder,.fields textarea::placeholder{color:rgba(251,248,241,.5)}
+  .fields input:focus,.fields textarea:focus{border-color:var(--orange)}
+
+  footer{padding:56px 0 0}
+  footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-bottom:40px}
+  footer h4{font-family:var(--c);font-weight:800;font-size:22px;text-transform:uppercase;margin-bottom:8px}
+
+  @media (max-width:980px){
+    nav{display:none}
+    .hero .wrap,.policy .wrap,.qform{grid-template-columns:1fr}
+    .label{max-width:520px;margin:20px auto 0}
+    .aisles{grid-template-columns:1fr 1fr}
+    .ticker .wrap{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr;row-gap:48px}
+    .steps::before{display:none}
+    footer .wrap{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){.aisles,.checks{grid-template-columns:1fr}.fragile{right:0}}
+</style>
+</head>
+<body>
+<div class="hazard"></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#">GOLDLINE<small>I Tech Solutions · Est. 1993</small></a>
+  <nav><a href="#aisles">Stock</a><a href="#process">How it ships</a><a href="#originals">Originals only</a><a href="#quote">Quote</a></nav>
+  <a class="btn" href="#quote">Bulk quote</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>In stock.<br><span>Out today.</span></h1>
+    <p>Original toner, ink, printers, computers and storage, held in four Mumbai godowns and dispatched to your office the same day.</p>
+    <div class="hero-btns"><a class="btn" href="#quote">Get a bulk quote →</a><a class="btn dark" href="#aisles">Browse the stock</a></div>
+  </div>
+  <div class="label" aria-label="Sample shipping label">
+    <div class="lrow"><div><span class="m">From</span><div class="v">Goldline · Godown 04<br>Tardeo, Mumbai</div></div><div><span class="m">To</span><div class="v">Your office<br>Anywhere in India</div></div></div>
+    <div class="lbig"><div><span class="m">Contents</span><div class="v">HP 88A × 40</div></div><span class="badge">Original</span></div>
+    <div class="lrow"><div><span class="m">Status</span><div class="v">Ex-stock</div></div><div><span class="m">Dispatch</span><div class="v">Today</div></div></div>
+    <div class="barcode"></div>
+    <div class="lfoot m"><span>GL-1993-0001</span><span>OEM sealed</span></div>
+    <div class="fragile">Handle with care</div>
+  </div>
+</div></section>
+
+<div class="ticker"><div class="wrap">
+  <div><b>04</b><span class="m">Godowns in Mumbai</span></div>
+  <div><b>03</b><span class="m">Sales offices</span></div>
+  <div><b>1993</b><span class="m">Shipping since</span></div>
+  <div><b>100%</b><span class="m">OEM original stock</span></div>
+</div></div>
+
+<section class="blk" id="aisles"><div class="wrap">
+  <div class="sh"><h2>Aisle by aisle</h2><p>What's on our shelves right now. Call for live quantities on any model.</p></div>
+  <div class="aisles">
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>A</b></div><div class="body"><h3>Toner cartridges</h3><p>HP, Canon, Brother, Xerox laser consumables.</p></div><div class="foot m"><span>Bulk qty</span><span class="ok">● In stock</span></div></div>
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>B</b></div><div class="body"><h3>Ink cartridges</h3><p>HP, Canon, Epson, Brother inkjet consumables.</p></div><div class="foot m"><span>Bulk qty</span><span class="ok">● In stock</span></div></div>
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>C</b></div><div class="body"><h3>Printers &amp; MFPs</h3><p>Laser, inkjet and multifunction machines.</p></div><div class="foot m"><span>Units</span><span class="ok">● In stock</span></div></div>
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>D</b></div><div class="body"><h3>Laptops &amp; desktops</h3><p>HP, Dell and Lenovo business machines.</p></div><div class="foot m"><span>Units</span><span class="ok">● On order</span></div></div>
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>E</b></div><div class="body"><h3>Storage</h3><p>Seagate drives, pen drives, memory cards.</p></div><div class="foot m"><span>Bulk qty</span><span class="ok">● In stock</span></div></div>
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>F</b></div><div class="body"><h3>Paper</h3><p>Copier, inkjet and specialty paper by the carton.</p></div><div class="foot m"><span>Cartons</span><span class="ok">● In stock</span></div></div>
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>G</b></div><div class="body"><h3>Bags &amp; accessories</h3><p>Targus laptop bags, backpacks, desk gear.</p></div><div class="foot m"><span>Units</span><span class="ok">● In stock</span></div></div>
+    <div class="aisle"><div class="top"><span class="m">Aisle</span><b>H</b></div><div class="body"><h3>Licences</h3><p>Genuine Microsoft Windows &amp; Office.</p></div><div class="foot m"><span>Digital</span><span class="ok">● Same day</span></div></div>
+  </div>
+</div></section>
+
+<section class="blk conv" id="process"><div class="wrap">
+  <div class="sh"><h2>How it ships</h2><p>From your message to your desk, usually inside a working day across Mumbai.</p></div>
+  <div class="steps">
+    <div class="step"><div class="box"><span>1</span></div><h3>Send the list</h3><p>Models and quantities by phone, email or the form below.</p></div>
+    <div class="step"><div class="box"><span>2</span></div><h3>Get the quote</h3><p>Pricing and live availability, usually within hours.</p></div>
+    <div class="step"><div class="box"><span>3</span></div><h3>We pick &amp; pack</h3><p>Pulled from the nearest of our four godowns, OEM-sealed.</p></div>
+    <div class="step"><div class="box"><span>4</span></div><h3>Delivered</h3><p>To your door with a GST invoice and full warranty.</p></div>
+  </div>
+</div></section>
+
+<section class="blk policy" id="originals"><div class="wrap">
+  <div>
+    <h2>Every box is the real thing.</h2>
+    <p style="font-size:20px;margin-top:20px;max-width:520px;font-weight:500">We're an authorised distributor for HP, Canon, Brother, Xerox, Samsung, Microsoft and Seagate. Every product carries the manufacturer's warranty, and Goldline stands behind it too.</p>
+  </div>
+  <div class="crate">
+    <div class="stamp">Rejected</div>
+    <ul>
+      <li>Compatibles <em>Never stocked</em></li>
+      <li>Refills <em>Never stocked</em></li>
+      <li>Refurbished <em>Never stocked</em></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="blk quote" id="quote"><div class="wrap">
+  <div class="sh"><h2>Load the order</h2><p style="color:rgba(251,248,241,.75)">Tick what you need, add model numbers, and we'll come back with a price.</p></div>
+  <form class="qform" action="mailto:enquiry@goldline.in" method="post" enctype="text/plain">
+    <div class="checks">
+      <label><input type="checkbox" name="need" value="toner">Toner</label>
+      <label><input type="checkbox" name="need" value="ink">Ink</label>
+      <label><input type="checkbox" name="need" value="printers">Printers</label>
+      <label><input type="checkbox" name="need" value="computers">Computers</label>
+      <label><input type="checkbox" name="need" value="storage">Storage</label>
+      <label><input type="checkbox" name="need" value="paper">Paper</label>
+      <label><input type="checkbox" name="need" value="bags">Bags</label>
+      <label><input type="checkbox" name="need" value="licences">Licences</label>
+    </div>
+    <div class="fields">
+      <input name="name" placeholder="Your name" required>
+      <input name="company" placeholder="Company">
+      <input name="phone" type="tel" placeholder="Phone">
+      <textarea name="items" rows="3" placeholder="Models & quantities, e.g. HP 88A × 40"></textarea>
+      <div style="margin-top:12px"><button class="btn" type="submit">Send for quote →</button></div>
+    </div>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><div class="logo">GOLDLINE</div><p style="margin-top:12px;max-width:360px">Goldline I Tech Solutions Pvt. Ltd. Authorised distributor of original IT products since 1993.</p></div>
+  <div><h4>Head office</h4><p>Arun Chambers, Basement No. 17<br>Tardeo, Mumbai Central (W)<br>Mumbai 400034</p></div>
+  <div><h4>Call / write</h4><p><a href="tel:+912242131000">022 4213 1000</a><br><a href="tel:+919029367707">+91 90293 67707</a><br><a href="mailto:enquiry@goldline.in">enquiry@goldline.in</a></p></div>
+</div><div class="hazard"></div></footer>
+
+</body>
+</html>

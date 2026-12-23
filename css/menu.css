@@ -1,0 +1,110 @@
+﻿#nav{
+	height: 39px;
+	font: 14px AvantGarde Bk BT;
+	border-radius: 3px;
+	float:left;
+	margin:50px 0px 0px 32px;
+}	
+
+.home 
+
+{
+  background:url(../images/home.png) no-repeat top left;
+  
+
+}
+
+.home:hover
+{
+    background:url(../images/home1.png) no-repeat top left;
+}
+
+
+#nav li{
+	list-style: none;
+	float: left;
+	position: relative;
+	width:auto;
+	margin:0px 0px 0px 0px;
+	display:block;
+	padding:10px 31px;
+}
+
+#nav .logo
+{
+    height:100px;
+    width:130px;
+    float:left;
+}
+
+#nav li a{
+	text-decoration: none;
+	color: #FFF;
+	height:40px;
+	display:block;
+}
+
+/*second level*/
+
+#nav ul{
+	background: #ffffff; 
+	padding: 0px;
+	float:left;
+	width:150px;
+	
+}
+
+
+#nav li a:hover{
+	color: #00adef;
+	
+}
+
+#nav ul li {
+	
+	height:10px;
+}
+#nav ul li a {
+	border-right: none;
+	color:#fff;
+	margin:0px 0px 0px 0px;
+}
+#nav ul li:hover{}
+#nav ul li:last-child { border-bottom: none;}
+#nav ul li:last-child a{ border-bottom: none;}
+/* Sub menus */
+#nav ul{
+	display: none;
+	visibility:hidden;
+	position: absolute;
+	top:40px;
+	z-index:102;
+}
+
+/* Third-level menus */
+#nav ul ul{
+	top: 0px;
+	left:140px;
+	display: none;
+	visibility:hidden;
+}
+/* Fourth-level menus */
+#nav ul ul ul{
+	top: 0px;
+	left:170px;
+	display: none;
+	visibility:hidden;
+	border: 1px solid #DDDDDD;
+}
+
+#nav ul li{
+	display: block;
+	visibility:visible;
+	height:20px;
+	width:200px;
+}
+#nav li:hover > ul{
+	display: block;
+	visibility:visible;
+	
+}
