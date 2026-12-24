@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% import '_parts.html' as ui %}
 {% block content %}
-{{ ui.page_hero(cat.long, cat.intro, crumb=('products.html','Products'), eyebrow=cat.brands, image='../assets/tiles/' ~ cat.tile ~ '.jpg') }}
+{{ ui.page_hero(cat.long, cat.intro, crumb=('products.html','Products'), eyebrow=cat.brands, collage=cat.collage) }}
 
 {% if cat.slug == 'cartridges' %}
 <section class="section">

@@ -111,3 +111,18 @@ h1,h2{text-transform:uppercase;letter-spacing:-.01em}
   .l-table .name a{font-size:18px}
   .l-spec b{font-size:40px}
 }
+
+/* ---- Polish ---- */
+:root{--stage:#EDEDE8;--card-radius:0;--collage-shape:#00853E;--collage-radius:0;--collage-opacity:.1;--brand-tag-bg:#2B2B2B;--brand-tag-fg:#fff}
+.hc{border:1px solid var(--line);box-shadow:8px 8px 0 rgba(0,133,62,.9)}
+.hc2{box-shadow:8px 8px 0 #2B2B2B}
+.hero-collage::before{inset:20px 0 10px 60px;background:repeating-linear-gradient(0deg,rgba(43,43,43,.14) 0 1px,transparent 1px 22px),repeating-linear-gradient(90deg,rgba(43,43,43,.14) 0 1px,transparent 1px 22px);opacity:1}
+.product-brand{font-family:var(--mono);font-weight:500}
+.product-cta{font-family:var(--mono);text-transform:uppercase;font-size:12.5px;letter-spacing:.06em;font-weight:500}
+.ico{color:var(--fg)}
+.value .ico{color:var(--accent)}
+.l-spec.img{display:flex;align-items:center;justify-content:center}
+.l-spec.img img{width:auto;height:auto;max-width:100%;object-fit:contain}
+.map-card{border:1px solid var(--line);box-shadow:8px 8px 0 var(--accent)}
+.cat-img{background:#2EB3AE;margin:-20px -20px 18px;height:220px}
+.cat-card{padding:20px}

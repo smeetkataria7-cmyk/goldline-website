@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% import '_parts.html' as ui %}
 {% block content %}
-{{ ui.page_hero('About Goldline', 'A Mumbai IT distributor built on one rule since 1993: sell only the genuine article, and deal honestly with everyone involved.', eyebrow='Est. 1993 · Tardeo, Mumbai', image='../assets/tiles/original.jpg') }}
+{{ ui.page_hero('About Goldline', 'A Mumbai IT distributor built on one rule since 1993: sell only the genuine article, and deal honestly with everyone involved.', eyebrow='Est. 1993 · Tardeo, Mumbai', collage=pc.about) }}
 
 <section class="section">
   <div class="wrap split">
@@ -27,9 +27,9 @@
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">What we stand for</p><h2>Our mission</h2></div>
     <div class="values">
-      <div class="value"><span class="value-num">01</span><h3>Quality and value</h3><p>Earn our clients' respect and loyalty by providing the highest quality and value.</p></div>
-      <div class="value"><span class="value-num">02</span><h3>Your objectives first</h3><p>Help clients achieve their business and personal goals with best-in-class IT products and solutions.</p></div>
-      <div class="value"><span class="value-num">03</span><h3>Honest dealing</h3><p>Fair and transparent dealings with our customers, employees, vendors and principals.</p></div>
+      <div class="value">{{ ui.icon("badge") }}<span class="value-num">01</span><h3>Quality and value</h3><p>Earn our clients' respect and loyalty by providing the highest quality and value.</p></div>
+      <div class="value">{{ ui.icon("target") }}<span class="value-num">02</span><h3>Your objectives first</h3><p>Help clients achieve their business and personal goals with best-in-class IT products and solutions.</p></div>
+      <div class="value">{{ ui.icon("hand") }}<span class="value-num">03</span><h3>Honest dealing</h3><p>Fair and transparent dealings with our customers, employees, vendors and principals.</p></div>
     </div>
   </div>
 </section>

@@ -1,14 +1,14 @@
 {% extends 'base.html' %}
 {% import '_parts.html' as ui %}
 {% block content %}
-{{ ui.page_hero('Why original', 'Refills and compatibles look cheaper on the shelf. Over the life of a printer, they usually cost more.', eyebrow='The case for genuine supplies', image='../assets/tiles/original.jpg') }}
+{{ ui.page_hero('Why original', 'Refills and compatibles look cheaper on the shelf. Over the life of a printer, they usually cost more.', eyebrow='The case for genuine supplies', collage=pc.why) }}
 
 <section class="section">
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">What the testing shows</p><h2>Originals simply perform better</h2></div>
     <div class="values four">
       {% for t, d in original_points %}
-      <div class="value"><span class="value-num">{{ '%02d'|format(loop.index) }}</span><h3>{{ t }}</h3><p>{{ d }}</p></div>
+      <div class="value">{{ ui.icon(["layers","shield","badge","recycle"][loop.index0]) }}<span class="value-num">{{ '%02d'|format(loop.index) }}</span><h3>{{ t }}</h3><p>{{ d }}</p></div>
       {% endfor %}
     </div>
   </div>

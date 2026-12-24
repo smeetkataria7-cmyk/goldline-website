@@ -1,6 +1,8 @@
 {# Shared building blocks. Each theme styles them through its own style.css. #}
 
-{% macro page_hero(title, lede, crumb=None, eyebrow=None, image=None) %}
+{% macro icon(name) %}<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{% if name=='shield' %}<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>{% elif name=='badge' %}<circle cx="12" cy="9" r="6"/><path d="M9 14.5L8 21l4-2 4 2-1-6.5"/><path d="M9.5 9l1.8 1.8L14.8 7.5"/>{% elif name=='target' %}<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>{% elif name=='hand' %}<path d="M3 12l4-4 3 1 3-2 4 1 4 4"/><path d="M7 8l-2 9 4 3 5-4"/><path d="M10 13l3-2 4 4-3 3"/>{% elif name=='layers' %}<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>{% elif name=='recycle' %}<path d="M7 19H4.5a1.5 1.5 0 01-1.3-2.2L6 12"/><path d="M11 19h8.5a1.5 1.5 0 001.3-2.2L19 13.5"/><path d="M14 5.2l-1.3-2.1a1.5 1.5 0 00-2.6 0L8.5 6"/><path d="M8 19l2-2-2-2M16.5 12l1 2.8 2.7-1M5 9.5l2.8.8.7-2.8"/>{% elif name=='mail' %}<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/>{% elif name=='file' %}<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>{% elif name=='check' %}<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/>{% elif name=='truck' %}<path d="M2 6h11v10H2zM13 9h4.5l3.5 3.5V16h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>{% elif name=='pin' %}<path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>{% elif name=='phone' %}<path d="M5 3h3.5l1.7 4.5-2.2 1.4a11 11 0 006.1 6.1l1.4-2.2L20 14.5V18a2 2 0 01-2.2 2A16 16 0 013 5.2 2 2 0 015 3z"/>{% elif name=='clock' %}<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>{% elif name=='box' %}<path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/>{% endif %}</svg>{% endmacro %}
+
+{% macro page_hero(title, lede, crumb=None, eyebrow=None, image=None, collage=None) %}
 <section class="page-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a>{% if crumb %}<span>/</span><a href="{{ crumb[0] }}">{{ crumb[1] }}</a>{% endif %}<span>/</span><span aria-current="page">{{ title }}</span></nav>
@@ -10,7 +12,11 @@
         <h1>{{ title }}</h1>
         <p class="lede">{{ lede }}</p>
       </div>
-      {% if image %}<div class="page-hero-img"><img src="{{ image }}" alt="" width="220" height="220"></div>{% endif %}
+      {% if collage %}
+      <div class="hero-collage" aria-hidden="true">
+        {% for src in collage[:3] %}<figure class="hc hc{{ loop.index }}{% if 'tiles/' in src %} hc-tile{% endif %}"><img src="{{ src }}" alt=""></figure>{% endfor %}
+      </div>
+      {% elif image %}<div class="page-hero-img"><img src="{{ image }}" alt="" width="220" height="220"></div>{% endif %}
     </div>
   </div>
 </section>
@@ -104,13 +110,13 @@
   <div class="product-grid">
     {% for p in g['items'] %}
     <article class="product">
-      <div class="product-img"><img src="{{ p.img }}" alt="{{ p.name }}" width="148" height="180" loading="lazy"></div>
+      <div class="product-stage"><span class="product-brand">{{ p.name.split(' ')[0] }}</span><img src="{{ p.img }}" alt="{{ p.name }}" loading="lazy"></div>
       <div class="product-body">
-        <h3>{{ p.name }}</h3>
+        <h3>{% for w in p.name.split(' ') %}{% if w|select('in','0123456789')|list or '-' in w %}<span class="nw">{{ w }}</span>{% else %}{{ w }}{% endif %}{% if not loop.last %} {% endif %}{% endfor %}</h3>
         {% if p.color %}<p class="product-color">{{ p.color }}</p>{% endif %}
         <ul>{% for s in p.specs %}<li>{{ s }}</li>{% endfor %}</ul>
       </div>
-      <a class="btn btn-small" href="contact.html?item={{ p.name|urlencode }}">Enquire</a>
+      <a class="product-cta" href="contact.html?item={{ p.name|urlencode }}"><span>Enquire for price</span><span aria-hidden="true">→</span></a>
     </article>
     {% endfor %}
   </div>

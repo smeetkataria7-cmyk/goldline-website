@@ -77,6 +77,11 @@ CATS = [
          intro='Copier, inkjet, photo and specialty paper, by the ream or by the carton, delivered with your consumables.',
          brands='Copier · Inkjet · Specialty', groups=[]),
 ]
+COLLAGE = {'printers': ['products/hp1_images.jpg', 'products/can1_images.jpg', 'products/brother3_images.jpg'], 'cartridges': ['tiles/cartridges.jpg', 'products/hp4_images.jpg', 'tiles/original.jpg'], 'computers': ['products/hplap1_images.jpg', 'products/delldes1_images.jpg', 'products/lentab1_images.jpg'], 'mobiles': ['products/iphone1_images.jpg', 'products/note1_images.jpg', 'products/ipad1_images.jpg'], 'storage': ['products/external1_images.png', 'products/internal1_images.png', 'products/pen1_images.jpg'], 'bags': ['products/laptopbags1_images.png', 'products/backpacks2_images.png', 'products/laptopbags3_images.png'], 'paper': ['tiles/paper.jpg', 'products/eps1_images.jpg', 'tiles/printers.jpg']}
+for c in CATS:
+    c['collage'] = ['../assets/' + p for p in COLLAGE[c['slug']]]
+PAGE_COLLAGE = dict(about=['tiles/original.jpg','products/hp1_images.jpg','products/hplap1_images.jpg'], products=['products/hp1_images.jpg','products/iphone1_images.jpg','products/external1_images.png'], why=['tiles/original.jpg','tiles/cartridges.jpg','products/hp2_images.jpg'], clients=['products/hplap2_images.jpg','products/hp3_images.jpg','products/laptopbags2_images.png'])
+PAGE_COLLAGE = {k: ['../assets/' + p for p in v] for k, v in PAGE_COLLAGE.items()}
 CAT = {c['slug']: c for c in CATS}
 
 NAV = [('index.html', 'Home'), ('about.html', 'About'), ('products.html', 'Products'),
@@ -120,7 +125,7 @@ def build(theme):
     shutil.copy(os.path.join(HERE, 'templates', 'site.js'), os.path.join(dest, 'assets', 'site.js'))
     for fname, tpl, ctx in PAGES:
         html = env.get_template(tpl).render(site=SITE, cats=CATS, cat_map=CAT, nav=NAV, page=fname, theme=meta,
-                                            testimonials=TESTIMONIALS, original_points=ORIGINAL_POINTS, **ctx)
+                                            testimonials=TESTIMONIALS, original_points=ORIGINAL_POINTS, pc=PAGE_COLLAGE, **ctx)
         open(os.path.join(dest, fname), 'w').write(html)
     print('built', theme, len(PAGES), 'pages')
 

@@ -237,6 +237,88 @@ h1,h2,h3,h4{font-family:var(--head-font);line-height:1.08;font-weight:var(--head
 .page-hero h1,.cat-card h3,.o-tile h3,.g-abody h3{overflow-wrap:break-word;hyphens:auto}
 @media (max-width:760px){.page-hero h1{font-size:clamp(32px,9.2vw,56px)}}
 
+/* ===================== Polish layer ===================== */
+/* Header gains depth once you scroll */
+.site-header{transition:box-shadow .25s,background .25s}
+.site-header.scrolled{box-shadow:0 10px 30px -12px rgba(0,0,0,.25)}
+
+/* Hero collage: Goldline's own product photos, shown at native size (never stretched) */
+.page-hero-grid{grid-template-columns:minmax(0,1fr) auto}
+.hero-collage{position:relative;width:400px;height:330px;flex:none}
+.hero-collage::before{content:"";position:absolute;inset:30px 10px 0 40px;background:var(--collage-shape,var(--accent));border-radius:var(--collage-radius,50%);opacity:var(--collage-opacity,.14)}
+.hc{position:absolute;margin:0;background:#fff;border-radius:var(--card-radius,6px);box-shadow:0 22px 44px -18px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.06);display:flex;align-items:center;justify-content:center;padding:14px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.hc img{max-width:100%;max-height:100%;width:auto;height:auto}
+.hc1{left:20px;top:46px;width:200px;height:236px;transform:rotate(-5deg);z-index:2}
+.hc2{right:14px;top:0;width:164px;height:176px;transform:rotate(6deg);z-index:1}
+.hc3{right:40px;bottom:0;width:150px;height:150px;transform:rotate(-2deg);z-index:3}
+.hc-tile{padding:0;overflow:hidden;background:#2EB3AE}
+.hc-tile img{max-width:none;max-height:none;width:100%;height:100%;object-fit:cover}
+.page-hero:hover .hc1{transform:rotate(-3deg) translateY(-4px)}
+.page-hero:hover .hc2{transform:rotate(3deg) translateY(-6px)}
+.page-hero:hover .hc3{transform:rotate(0) translateY(-3px)}
+
+/* Category images: teal panel matches the photo ground, photo kept at native size so it stays sharp */
+.cat-img{display:flex;align-items:center;justify-content:center;background:#2EB3AE;aspect-ratio:auto;height:210px}
+.cat-img img{width:auto;height:100%;max-height:220px;object-fit:contain}
+
+/* Product cards v2 */
+.product{padding:0;overflow:hidden;position:relative}
+.product-stage{position:relative;height:220px;background:var(--stage,#F2F2EE);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-stage::after{content:"";position:absolute;left:22%;right:22%;bottom:22px;height:14px;background:radial-gradient(closest-side,rgba(0,0,0,.18),transparent);pointer-events:none}
+.product-stage img{max-height:176px;width:auto;mix-blend-mode:multiply;transition:transform .45s cubic-bezier(.2,.7,.2,1);position:relative;z-index:1}
+.product:hover .product-stage img{transform:translateY(-6px) scale(1.04)}
+.product-brand{position:absolute;top:12px;left:12px;z-index:2;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;background:var(--brand-tag-bg,var(--fg));color:var(--brand-tag-fg,var(--bg));border-radius:var(--chip-radius,var(--radius,0))}
+.product-body{padding:18px 18px 8px}
+.product ul{margin-bottom:10px}
+.product li{position:relative;padding:6px 0 6px 16px;border-top:1px solid var(--line)}
+.product li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.product-cta{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-top:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.product-cta span:last-child{transition:transform .2s}
+.product-cta:hover{background:var(--accent);color:var(--accent-ink)}
+.product-cta:hover span:last-child{transform:translateX(4px)}
+.product-img{display:none}
+
+/* Icons */
+.ico{width:34px;height:34px;color:var(--icon-color,var(--accent));display:block;margin-bottom:14px}
+.value .ico{width:40px;height:40px}
+.steps li .ico{width:30px;height:30px;margin-bottom:10px}
+.steps li::before{font-size:13px;opacity:.6;margin-bottom:12px}
+.info-block .ico{width:24px;height:24px;margin-bottom:8px}
+
+/* Map card (also covers the space if the map can't load) */
+.map-section{position:relative;background:var(--surface);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;min-height:420px}
+.map-card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;display:flex;align-items:center;gap:16px;background:var(--card-bg,#fff);color:var(--fg);padding:18px 20px;box-shadow:0 24px 50px -20px rgba(0,0,0,.4);border-radius:var(--card-radius,6px);max-width:calc(100% - 40px)}
+.map-card b{display:block}
+.map-card span{font-size:14px;opacity:.75}
+.map-section iframe{position:relative;z-index:1}
+
+/* Scroll reveal (only when JS runs) */
+.js-reveal .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js-reveal .rv.in{opacity:1;transform:none}
+
+/* Footer watermark */
+.site-footer{position:relative;overflow:hidden}
+.site-footer::after{content:"";position:absolute;right:-60px;bottom:-60px;width:340px;height:340px;background:url(../../assets/mark.png) center/contain no-repeat;opacity:.05;pointer-events:none}
+
+@media (max-width:1080px){
+  .hero-collage{width:320px;height:270px;transform:scale(.9);transform-origin:right bottom}
+}
+@media (max-width:760px){
+  .page-hero-grid{grid-template-columns:1fr}
+  .hero-collage{width:300px;height:250px;margin:8px auto 0;transform:none}
+  .hc1{width:150px;height:178px;top:40px;left:10px}.hc2{width:124px;height:132px}.hc3{width:116px;height:116px;right:24px}
+  .map-card{flex-wrap:wrap;top:auto;bottom:20px;transform:translateX(-50%)}
+  .product-stage{height:180px}.product-stage img{max-height:150px}
+}
+@media (prefers-reduced-motion:reduce){.js-reveal .rv{opacity:1;transform:none}}
+.nw{white-space:nowrap}
+.product h3{overflow-wrap:normal;hyphens:manual}
+@media (max-width:520px){.product-grid{grid-template-columns:1fr}.product-stage{height:200px}.product-stage img{max-height:170px}}
+.contact-layout>*,.split>*,.g-qgrid>*,.d-visit .wrap>*{min-width:0}
+@media (max-width:760px){.btn{white-space:normal;text-align:center}}
+.split .policy-grid{grid-template-columns:1fr}
+.policy-item s{overflow-wrap:normal}
+
 /* ===== Theme ===== */
 /* 04 · BOMBAY DECO — Goldline deep green, cream, Goldline teal; Bodoni + Josefin; arches & sunbursts */
 :root{
@@ -394,3 +476,36 @@ h2 em,h1 em{font-style:italic;color:var(--teal)}
 }
 .contact-info .btn-ghost{color:var(--cream);border-color:var(--teal-l)}
 .contact-info .btn-ghost:hover{background:var(--cream);color:var(--green)}
+
+/* ---- Polish ---- */
+:root{--stage:#F4EFE3;--card-radius:999px 999px 0 0;--brand-tag-bg:#0D4A2A;--brand-tag-fg:#F4EFE3;--icon-color:#2EB3AE}
+.page-hero-grid{grid-template-columns:1fr}
+.page-hero .hero-collage{display:block;margin:44px auto -80px;width:440px;height:280px}
+.page-hero{padding-bottom:110px}
+.hero-collage::before{display:none}
+.hc{border-radius:999px 999px 0 0;padding:34px 16px 12px;box-shadow:0 0 0 1px #2EB3AE,0 0 0 9px #0D4A2A,0 0 0 10px rgba(46,179,174,.6),0 30px 50px -20px rgba(0,0,0,.5)}
+.hc1{left:50%;top:10px;transform:translateX(-50%);width:190px;height:250px;z-index:3}
+.hc2{left:10px;right:auto;top:70px;width:150px;height:200px;transform:none}
+.hc3{right:10px;bottom:auto;top:70px;width:150px;height:200px;transform:none}
+.page-hero:hover .hc1{transform:translateX(-50%) translateY(-6px)}
+.page-hero:hover .hc2,.page-hero:hover .hc3{transform:translateY(-4px)}
+.hc-tile{padding:0}
+.page-hero + .section{padding-top:140px}
+.product-stage{border-radius:160px 160px 0 0;margin:14px 14px 0;height:210px;background:#EFE8D6}
+.product{border-color:var(--fg)}
+.product-brand{left:50%;transform:translateX(-50%);top:auto;bottom:10px;letter-spacing:.2em;font-weight:600;font-size:10px}
+.product-body{text-align:center}
+.product li{padding-left:0;text-align:center}
+.product li::before{display:none}
+.product-cta{justify-content:center;gap:10px;letter-spacing:.2em;text-transform:uppercase;font-size:12px;border-top:1px solid var(--line)}
+.product-cta:hover{background:var(--green);color:var(--cream)}
+.map-card{outline:1px solid var(--teal);outline-offset:-7px;padding:22px 24px}
+.value .ico,.steps li .ico{margin-left:auto;margin-right:auto}
+.cat-img{background:#2EB3AE;height:auto;aspect-ratio:1/1}
+.cat-img img{height:100%;object-fit:cover}
+@media (max-width:760px){
+  .page-hero .hero-collage{width:300px;height:210px;margin-bottom:-60px}
+  .hc1{width:140px;height:190px}.hc2,.hc3{width:110px;height:150px;top:50px}
+  .page-hero + .section{padding-top:100px}
+}
+@media (max-width:760px){.page-hero h1{max-width:none;font-size:clamp(30px,8.6vw,48px)}}

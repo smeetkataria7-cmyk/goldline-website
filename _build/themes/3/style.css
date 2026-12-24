@@ -142,3 +142,20 @@ h3,.cat-card h3,.value h3,.info-card h3,.compare-col h3,.quote figcaption b{font
   .g-lbig .g-v{font-size:36px}
   .g-ticker b{font-size:44px}
 }
+
+/* ---- Polish ---- */
+:root{--stage:#F1F1EC;--card-radius:0;--collage-shape:#0F9A4E;--collage-radius:0;--collage-opacity:1;--brand-tag-bg:#232523;--brand-tag-fg:#fff}
+.hero-collage::before{inset:34px 10px 0 52px;background:repeating-linear-gradient(-45deg,#232523 0 16px,#0F9A4E 16px 32px);opacity:1;border:3px solid #232523}
+.hc{border:3px solid var(--line);box-shadow:8px 10px 0 rgba(35,37,35,.3)}
+.hc::before{content:"";position:absolute;width:86px;height:26px;background:rgba(240,228,196,.85);top:-13px;left:50%;transform:translateX(-50%) rotate(-4deg)}
+.product{border:3px solid var(--line)}
+.product-stage{border-bottom:3px solid var(--line);background-image:radial-gradient(rgba(35,37,35,.08) 1px,transparent 1.3px);background-size:6px 6px}
+.product-brand{font-family:var(--mono);font-weight:700}
+.product-cta{border-top:0;background:#232523;color:#ECECE6;font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:17px;letter-spacing:.03em}
+.product-cta:hover{background:var(--accent);color:#fff}
+.product li::before{border-radius:0}
+.g-aisle img{object-fit:contain;background:#2EB3AE;height:200px;aspect-ratio:auto}
+.map-card{border:3px solid var(--line);box-shadow:8px 8px 0 var(--accent)}
+.cat-img{height:210px}
+.ico{color:var(--fg)}
+.steps li .ico,.value .ico{color:var(--accent)}

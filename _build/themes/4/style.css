@@ -154,3 +154,36 @@ h2 em,h1 em{font-style:italic;color:var(--teal)}
 }
 .contact-info .btn-ghost{color:var(--cream);border-color:var(--teal-l)}
 .contact-info .btn-ghost:hover{background:var(--cream);color:var(--green)}
+
+/* ---- Polish ---- */
+:root{--stage:#F4EFE3;--card-radius:999px 999px 0 0;--brand-tag-bg:#0D4A2A;--brand-tag-fg:#F4EFE3;--icon-color:#2EB3AE}
+.page-hero-grid{grid-template-columns:1fr}
+.page-hero .hero-collage{display:block;margin:44px auto -80px;width:440px;height:280px}
+.page-hero{padding-bottom:110px}
+.hero-collage::before{display:none}
+.hc{border-radius:999px 999px 0 0;padding:34px 16px 12px;box-shadow:0 0 0 1px #2EB3AE,0 0 0 9px #0D4A2A,0 0 0 10px rgba(46,179,174,.6),0 30px 50px -20px rgba(0,0,0,.5)}
+.hc1{left:50%;top:10px;transform:translateX(-50%);width:190px;height:250px;z-index:3}
+.hc2{left:10px;right:auto;top:70px;width:150px;height:200px;transform:none}
+.hc3{right:10px;bottom:auto;top:70px;width:150px;height:200px;transform:none}
+.page-hero:hover .hc1{transform:translateX(-50%) translateY(-6px)}
+.page-hero:hover .hc2,.page-hero:hover .hc3{transform:translateY(-4px)}
+.hc-tile{padding:0}
+.page-hero + .section{padding-top:140px}
+.product-stage{border-radius:160px 160px 0 0;margin:14px 14px 0;height:210px;background:#EFE8D6}
+.product{border-color:var(--fg)}
+.product-brand{left:50%;transform:translateX(-50%);top:auto;bottom:10px;letter-spacing:.2em;font-weight:600;font-size:10px}
+.product-body{text-align:center}
+.product li{padding-left:0;text-align:center}
+.product li::before{display:none}
+.product-cta{justify-content:center;gap:10px;letter-spacing:.2em;text-transform:uppercase;font-size:12px;border-top:1px solid var(--line)}
+.product-cta:hover{background:var(--green);color:var(--cream)}
+.map-card{outline:1px solid var(--teal);outline-offset:-7px;padding:22px 24px}
+.value .ico,.steps li .ico{margin-left:auto;margin-right:auto}
+.cat-img{background:#2EB3AE;height:auto;aspect-ratio:1/1}
+.cat-img img{height:100%;object-fit:cover}
+@media (max-width:760px){
+  .page-hero .hero-collage{width:300px;height:210px;margin-bottom:-60px}
+  .hc1{width:140px;height:190px}.hc2,.hc3{width:110px;height:150px;top:50px}
+  .page-hero + .section{padding-top:100px}
+}
+@media (max-width:760px){.page-hero h1{max-width:none;font-size:clamp(30px,8.6vw,48px)}}

@@ -10,16 +10,17 @@
       {{ ui.enquiry_form(site) }}
     </div>
     <aside class="contact-info">
-      <div class="info-block"><h3>Office</h3><address>{{ site.address|join('<br>'|safe) }}</address></div>
-      <div class="info-block"><h3>Phone</h3><p>Board line: <a href="tel:{{ site.board_tel }}">{{ site.board }}</a><br>Mobile: <a href="tel:{{ site.mobile_tel }}">{{ site.mobile }}</a></p></div>
-      <div class="info-block"><h3>Email</h3><p>Enquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>Sales: <a href="mailto:{{ site.sales }}">{{ site.sales }}</a><br>Admin: <a href="mailto:{{ site.admin }}">{{ site.admin }}</a></p></div>
-      <div class="info-block"><h3>Hours</h3><p>{{ site.hours }}</p></div>
+      <div class="info-block">{{ ui.icon("pin") }}<h3>Office</h3><address>{{ site.address|join('<br>'|safe) }}</address></div>
+      <div class="info-block">{{ ui.icon("phone") }}<h3>Phone</h3><p>Board line: <a href="tel:{{ site.board_tel }}">{{ site.board }}</a><br>Mobile: <a href="tel:{{ site.mobile_tel }}">{{ site.mobile }}</a></p></div>
+      <div class="info-block">{{ ui.icon("mail") }}<h3>Email</h3><p>Enquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>Sales: <a href="mailto:{{ site.sales }}">{{ site.sales }}</a><br>Admin: <a href="mailto:{{ site.admin }}">{{ site.admin }}</a></p></div>
+      <div class="info-block">{{ ui.icon("clock") }}<h3>Hours</h3><p>{{ site.hours }}</p></div>
       <a class="btn btn-ghost" href="https://wa.me/919029367707" target="_blank" rel="noopener">Message on WhatsApp</a>
     </aside>
   </div>
 </section>
 
 <section class="map-section">
+  <div class="map-card"><img src="../assets/mark.png" alt="" width="40" height="40"><div><b>Goldline I Tech Solutions</b><span>{{ site.address|join(', ') }}</span></div><a class="btn btn-primary btn-small" href="https://maps.google.com/?q=Arun+Chambers+Tardeo+Mumbai+400034" target="_blank" rel="noopener">Open in Google Maps</a></div>
   <iframe title="Goldline office location on Google Maps" src="{{ site.map }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </section>
 {% endblock %}

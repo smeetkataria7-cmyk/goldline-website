@@ -125,3 +125,23 @@ h1,h2,h3{text-transform:uppercase;letter-spacing:-.01em;line-height:.92}
   .o-tile img{width:104px;top:18px;right:18px;bottom:auto;max-width:none}
   .o-tile h3,.o-t1 h3{font-size:clamp(30px,8vw,48px);max-width:none}
 }
+
+/* ---- Polish ---- */
+:root{--stage:#ECEBE4;--card-radius:0;--collage-shape:#19C46A;--collage-opacity:.95;--brand-tag-bg:#19C46A;--brand-tag-fg:#0B1A10}
+.section-alt{--stage:#F1F0EA}
+.hero-collage::before{inset:24px 20px 6px 50px}
+.hc{box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+.hc2{background:#F3F3EF}
+.product{border:0}
+.product-cta{border-top:1px solid var(--line);font-family:var(--head-font);text-transform:uppercase;letter-spacing:.03em;padding-top:16px}
+.product-brand{font-family:var(--head-font);font-weight:800}
+.page-hero{padding-bottom:88px}
+.map-section{background-color:#1D201D}
+.map-card{border-left:6px solid var(--accent)}
+.cat-img{border-radius:0;height:230px}
+.ico{color:var(--accent)}
+.section-alt .ico{color:#0E7A40}
+.o-tile h3{font-size:clamp(26px,2.5vw,38px)}
+.o-t1 h3{font-size:clamp(44px,5.2vw,80px)}
+.o-tile>div{max-width:64%}.o-t1>div{max-width:74%}
+@media (max-width:1080px){.o-tile>div,.o-t1>div{max-width:100%}.o-tile h3,.o-t1 h3{font-size:clamp(28px,7.4vw,46px)}}
