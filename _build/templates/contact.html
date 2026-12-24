@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+{{ ui.page_hero('Contact & quotes', 'Send your requirement and we will reply with pricing and availability, usually within one working day.', eyebrow='Get in touch') }}
+
+<section class="section">
+  <div class="wrap contact-layout">
+    <div class="contact-form-wrap">
+      <h2>Request a quote</h2>
+      {{ ui.enquiry_form(site) }}
+    </div>
+    <aside class="contact-info">
+      <div class="info-block"><h3>Office</h3><address>{{ site.address|join('<br>'|safe) }}</address></div>
+      <div class="info-block"><h3>Phone</h3><p>Board line: <a href="tel:{{ site.board_tel }}">{{ site.board }}</a><br>Mobile: <a href="tel:{{ site.mobile_tel }}">{{ site.mobile }}</a></p></div>
+      <div class="info-block"><h3>Email</h3><p>Enquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>Sales: <a href="mailto:{{ site.sales }}">{{ site.sales }}</a><br>Admin: <a href="mailto:{{ site.admin }}">{{ site.admin }}</a></p></div>
+      <div class="info-block"><h3>Hours</h3><p>{{ site.hours }}</p></div>
+      <a class="btn btn-ghost" href="https://wa.me/919029367707" target="_blank" rel="noopener">Message on WhatsApp</a>
+    </aside>
+  </div>
+</section>
+
+<section class="map-section">
+  <iframe title="Goldline office location on Google Maps" src="{{ site.map }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+{% endblock %}

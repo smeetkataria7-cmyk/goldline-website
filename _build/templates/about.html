@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+{{ ui.page_hero('About Goldline', 'A Mumbai IT distributor built on one rule since 1993: sell only the genuine article, and deal honestly with everyone involved.', eyebrow='Est. 1993 · Tardeo, Mumbai', image='../assets/tiles/original.jpg') }}
+
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Who we are</p>
+      <h2>{{ site.years }} years of original IT supplies.</h2>
+    </div>
+    <div class="prose">
+      <p>Goldline I Tech Solutions was established in {{ site.founded }} and has been supplying Mumbai's offices, banks and businesses ever since. We are authorised distributors for HP, Samsung, Brother, Xerox, Canon, Microsoft and Seagate.</p>
+      <p>We deal in originals only. We do not stock compatibles, refills or refurbished products, so every item we supply is backed by the manufacturer's warranty and by Goldline.</p>
+      <p>With three offices and four godowns, we hold ready stock for immediate delivery, whether you need one cartridge or a full fleet of printers.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    {{ ui.stats(site) }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">What we stand for</p><h2>Our mission</h2></div>
+    <div class="values">
+      <div class="value"><span class="value-num">01</span><h3>Quality and value</h3><p>Earn our clients' respect and loyalty by providing the highest quality and value.</p></div>
+      <div class="value"><span class="value-num">02</span><h3>Your objectives first</h3><p>Help clients achieve their business and personal goals with best-in-class IT products and solutions.</p></div>
+      <div class="value"><span class="value-num">03</span><h3>Honest dealing</h3><p>Fair and transparent dealings with our customers, employees, vendors and principals.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Authorised distributor</p><h2>Proud to work with</h2></div>
+    {{ ui.brand_row(site, theme.brand_variant) }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Our promise</p><h2>Originals only. No exceptions.</h2></div>
+    {{ ui.policy() }}
+  </div>
+</section>
+
+{{ ui.cta_band('Work with Goldline', 'Send your requirement and get pricing and availability within one working day.') }}
+{% endblock %}

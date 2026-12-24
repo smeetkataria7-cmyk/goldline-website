@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+{{ ui.page_hero(cat.long, cat.intro, crumb=('products.html','Products'), eyebrow=cat.brands, image='../assets/tiles/' ~ cat.tile ~ '.jpg') }}
+
+{% if cat.slug == 'cartridges' %}
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Cartridge finder</p>
+      <h2>Tell us your printer, and we'll match the cartridge.</h2>
+      <p class="lede-sm">Not sure which cartridge you need? Enter your printer model and we'll confirm the exact original cartridge, price and stock.</p>
+    </div>
+    <form class="finder js-finder">
+      <div class="field"><label for="c-brand">Printer brand</label>
+        <select id="c-brand" name="brand"><option>HP</option><option>Canon</option><option>Brother</option><option>Xerox</option><option>Samsung</option><option>Epson</option><option>Ricoh</option></select></div>
+      <div class="field"><label for="c-kind">Type</label>
+        <select id="c-kind" name="kind"><option>Toner (laser)</option><option>Ink (inkjet)</option><option>Not sure</option></select></div>
+      <div class="field"><label for="c-model">Printer model</label><input id="c-model" name="model" placeholder="e.g. LaserJet M1005"></div>
+      <div class="field"><label for="c-qty">Quantity</label><input id="c-qty" name="qty" inputmode="numeric" placeholder="e.g. 20"></div>
+      <div class="form-foot full"><button class="btn btn-primary" type="submit">Find my cartridge</button></div>
+    </form>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">In ready stock</p><h2>Cartridges by brand</h2></div>
+    <div class="info-grid">
+      <div class="info-card"><img src="../assets/brands/hp.png" alt="HP"><h3>HP</h3><p>LaserJet toner and original HP ink, including high-yield XL cartridges.</p><a href="contact.html?need={{ 'HP cartridges'|urlencode }}">Enquire →</a></div>
+      <div class="info-card"><img src="../assets/brands/canon.png" alt="Canon"><h3>Canon</h3><p>Toner for imageCLASS and LBP lasers, and PIXMA ink cartridges.</p><a href="contact.html?need={{ 'Canon cartridges'|urlencode }}">Enquire →</a></div>
+      <div class="info-card"><img src="../assets/brands/brother.png" alt="Brother"><h3>Brother</h3><p>Toner, drum units and ink for Brother lasers and inkjets.</p><a href="contact.html?need={{ 'Brother cartridges'|urlencode }}">Enquire →</a></div>
+      <div class="info-card"><img src="../assets/brands/xerox.png" alt="Xerox"><h3>Xerox</h3><p>Toner and drums for Xerox printers and multifunction copiers.</p><a href="contact.html?need={{ 'Xerox cartridges'|urlencode }}">Enquire →</a></div>
+      <div class="info-card"><img src="../assets/brands/samsung.png" alt="Samsung"><h3>Samsung</h3><p>Original toner for Samsung mono and colour laser printers.</p><a href="contact.html?need={{ 'Samsung cartridges'|urlencode }}">Enquire →</a></div>
+      <div class="info-card"><h3 class="no-logo">Epson</h3><p>Original ink bottles and cartridges for Epson inkjets.</p><a href="contact.html?need={{ 'Epson cartridges'|urlencode }}">Enquire →</a></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Our promise</p><h2>Why we only sell originals</h2></div>
+    {{ ui.policy() }}
+    <p class="center-link"><a class="btn btn-ghost" href="why-original.html">Read why originals matter →</a></p>
+  </div>
+</section>
+
+{% elif cat.slug == 'paper' %}
+<section class="section">
+  <div class="wrap">
+    <div class="info-grid three">
+      <div class="info-card"><h3 class="no-logo">Copier paper</h3><p>A4 and A3 multipurpose paper in 70, 75 and 80 GSM for everyday printing and copying. Supplied by the ream, box or carton.</p><a href="contact.html?need={{ 'Copier paper'|urlencode }}">Enquire →</a></div>
+      <div class="info-card"><h3 class="no-logo">Inkjet &amp; photo paper</h3><p>Coated inkjet paper and glossy or matte photo paper for presentations, proofs and marketing material.</p><a href="contact.html?need={{ 'Inkjet / photo paper'|urlencode }}">Enquire →</a></div>
+      <div class="info-card"><h3 class="no-logo">Specialty stock</h3><p>Card stock, coloured paper, labels and other specialty media for printers and copiers.</p><a href="contact.html?need={{ 'Specialty paper'|urlencode }}">Enquire →</a></div>
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="wrap split">
+    <div><p class="eyebrow">One delivery</p><h2>Paper with your toner, on the same invoice.</h2></div>
+    <div class="prose"><p>Most clients order paper alongside their cartridges and consumables. Add it to any enquiry and we deliver everything together from our nearest godown.</p>
+      <p><a class="btn btn-primary" href="contact.html?need={{ 'Paper + consumables'|urlencode }}">Add paper to an order</a></p></div>
+  </div>
+</section>
+
+{% else %}
+<section class="section">
+  <div class="wrap">
+    <p class="notice">Popular models from our range. Stock changes often, so <a href="contact.html">ask us</a> for current models, pricing and bulk rates.</p>
+    {{ ui.product_groups(cat.groups) }}
+  </div>
+</section>
+{% endif %}
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">More from Goldline</p><h2>Other categories</h2></div>
+    {{ ui.cat_grid(cats|rejectattr('slug','equalto',cat.slug)|list) }}
+  </div>
+</section>
+
+{{ ui.cta_band('Need ' ~ cat.long|lower ~ ' in bulk?', 'Send your list of models and quantities. We reply with pricing and availability within one working day.') }}
+{% endblock %}

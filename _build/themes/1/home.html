@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+<section class="l-hero">
+  <div class="wrap">
+    <div class="l-hero-main">
+      <h1>Original<br>IT supplies.<br><em>Nothing</em> else.</h1>
+      <div class="l-hero-foot">
+        <p>Goldline is an authorised distributor of printers, cartridges, computers, storage and licences for offices across Mumbai, supplying businesses since 1993.</p>
+        <div class="acts"><a class="btn btn-primary" href="contact.html">Bulk quote</a><a class="btn btn-ghost" href="products.html">View the range</a></div>
+      </div>
+    </div>
+    <aside class="l-side">
+      <div class="l-spec"><span>Established</span><b>1993</b></div>
+      <div class="l-spec"><span>Offices</span><b>03</b></div>
+      <div class="l-spec"><span>Godowns, ready stock</span><b>04</b></div>
+      <div class="l-spec img"><img src="../assets/tiles/cartridges.jpg" alt="Original HP toner cartridges"><div class="l-stamp">Certified<b>100% OEM</b>No compatibles</div></div>
+    </aside>
+  </div>
+</section>
+
+<div class="l-wrapper">
+<section class="l-sec">
+  <div class="l-label"><b>01</b><span>Supply policy</span></div>
+  <div class="l-body">
+    <h2>We sell originals. Only originals.</h2>
+    <p class="lede">Every unit we ship comes from the manufacturer and is covered by both Goldline and the OEM's warranty. For {{ site.years }} years we have refused to stock the three things that cause most office printing problems.</p>
+    {{ ui.policy() }}
+  </div>
+</section>
+
+<section class="l-sec">
+  <div class="l-label"><b>02</b><span>Product range</span></div>
+  <div class="l-body">
+    <h2>The range, itemised.</h2>
+    <table class="l-table">
+      <thead><tr><th></th><th class="code">Code</th><th>Category</th><th class="brands">Brands</th><th>Availability</th><th></th></tr></thead>
+      <tbody>
+        {% for c in cats %}
+        <tr onclick="location.href='{{ c.slug }}.html'">
+          <td class="thumb"><img src="../assets/tiles/{{ c.tile }}.jpg" alt=""></td>
+          <td class="code">GL-{{ '%02d'|format(loop.index) }}</td>
+          <td class="name"><a href="{{ c.slug }}.html">{{ c.long }}</a></td>
+          <td class="brands">{{ c.brands }}</td>
+          <td class="stock">{% if c.slug == 'computers' or c.slug == 'mobiles' %}On order{% else %}Ex-stock{% endif %}</td>
+          <td class="go">View →</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="l-sec">
+  <div class="l-label"><b>03</b><span>Authorisations</span></div>
+  <div class="l-body">
+    <h2>Authorised by the makers.</h2>
+    {{ ui.brand_row(site, theme.brand_variant) }}
+  </div>
+</section>
+
+<section class="l-sec">
+  <div class="l-label"><b>04</b><span>Track record</span></div>
+  <div class="l-body">
+    <h2>{{ site.years }} years on the books.</h2>
+    {{ ui.stats(site) }}
+  </div>
+</section>
+
+<section class="l-sec">
+  <div class="l-label"><b>05</b><span>Client note</span></div>
+  <div class="l-body">
+    <div class="l-quote">
+      <div><blockquote>“{{ testimonials[0].quote }}”</blockquote><cite>{{ testimonials[0].who }}, {{ testimonials[0].org }}</cite></div>
+      <div><a class="btn btn-ghost" href="clients.html">More from our clients →</a></div>
+    </div>
+  </div>
+</section>
+</div>
+
+{{ ui.cta_band('Send us your requirement.', 'List what you need: model numbers, quantities, delivery address. We reply with pricing and availability within one working day.', 'Submit requisition') }}
+{% endblock %}

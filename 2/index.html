@@ -3,202 +3,181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Goldline — Originals only. Since 1993.</title>
-<meta name="description" content="No compatibles. No refills. No refurbished. Goldline supplies only original printers, cartridges and IT products. Mumbai, since 1993.">
+<title>Original IT supplies since 1993 · Goldline I Tech Solutions, Mumbai</title>
+<meta name="description" content="Authorised distributor of original HP, Canon, Brother, Xerox, Samsung, Microsoft and Seagate products in Mumbai since 1993. No compatibles, no refills, no refurbished.">
+<link rel="icon" href="../assets/mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-  :root{--black:#0C0C0B;--yellow:#F7C600;--red:#E2341D;--bone:#F4F1EA;--grey:#9A968C;
-        --d:"Anton",Impact,sans-serif;--b:"Manrope",system-ui,sans-serif}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--black);color:var(--bone);font-family:var(--b);font-size:17px;line-height:1.5}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1440px;margin:0 auto;padding:0 32px}
-  .d{font-family:var(--d);text-transform:uppercase;line-height:.88;letter-spacing:.005em;font-weight:400}
-
-  header{position:sticky;top:0;z-index:10;background:var(--black)}
-  header .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
-  .logo{font-family:var(--d);font-size:28px;letter-spacing:.02em}
-  .logo span{background:var(--yellow);color:var(--black);padding:0 6px;margin-left:4px}
-  header nav{display:flex;gap:28px;font-weight:600;font-size:15px}
-  header nav a:hover{color:var(--yellow)}
-  .cta{background:var(--yellow);color:var(--black);font-weight:800;padding:12px 20px;font-size:15px;display:inline-block;transition:transform .15s}
-  .cta:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 var(--bone)}
-
-  /* Hero */
-  .hero{padding:40px 0 0;overflow:hidden}
-  .hero h1{font-size:clamp(110px,24vw,380px);color:var(--yellow)}
-  .nots{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:8px}
-  .nots span{font-family:var(--d);font-size:clamp(40px,7vw,108px);text-transform:uppercase;line-height:1;color:var(--grey);position:relative}
-  .nots span::after{content:"";position:absolute;left:-2%;right:-2%;top:52%;height:.12em;background:var(--red);transform:rotate(-4deg)}
-  .hero-row{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;padding:48px 0 56px;border-bottom:2px solid var(--bone)}
-  .hero-row p{font-size:22px;max-width:560px}
-  .hero-row p b{color:var(--yellow)}
-  .hero-row .right{display:flex;justify-content:flex-end;gap:12px;flex-wrap:wrap}
-  .cta.out{background:transparent;color:var(--bone);border:2px solid var(--bone)}
-
-  /* Marquee */
-  .marquee{background:var(--yellow);color:var(--black);overflow:hidden;white-space:nowrap;padding:18px 0;border-bottom:2px solid var(--black)}
-  .marquee div{display:inline-block;animation:run 28s linear infinite}
-  .marquee span{font-family:var(--d);font-size:44px;text-transform:uppercase;margin:0 28px}
-  .marquee span.dot{color:var(--red)}
-  @keyframes run{to{transform:translateX(-50%)}}
-  @media (prefers-reduced-motion:reduce){.marquee div{animation:none}}
-
-  /* Manifesto */
-  .manifesto{background:var(--bone);color:var(--black);padding:96px 0}
-  .manifesto .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-  .manifesto h2{font-size:clamp(64px,9vw,150px)}
-  .manifesto h2{line-height:.95}
-  .manifesto h2 em{font-style:normal;background:var(--yellow);padding:.06em .1em 0;display:inline-block;line-height:.9;margin-top:.08em}
-  .rules{list-style:none;counter-reset:r}
-  .rules li{counter-increment:r;border-top:2px solid var(--black);padding:22px 0 22px 72px;position:relative}
-  .rules li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:18px;font-family:var(--d);font-size:44px;line-height:1}
-  .rules b{display:block;font-size:22px;font-weight:800;margin-bottom:4px}
-
-  /* Products */
-  .products{padding:96px 0}
-  .head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
-  .head h2{font-size:clamp(60px,8vw,130px)}
-  .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-  .tile{position:relative;padding:24px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .2s}
-  .tile:hover{transform:rotate(-1deg) scale(1.01)}
-  .tile .n{font-family:var(--d);font-size:150px;line-height:.75;opacity:.18;position:absolute;right:12px;bottom:6px}
-  .tile h3{font-family:var(--d);font-size:54px;text-transform:uppercase;line-height:.9;font-weight:400;position:relative}
-  .tile p{position:relative;max-width:30ch;font-weight:600}
-  .t1{grid-column:span 4;background:var(--yellow);color:var(--black);min-height:380px}
-  .t1 h3{font-size:110px}
-  .t2{grid-column:span 2;background:var(--red)}
-  .t3,.t4,.t5{grid-column:span 2;background:#1E1E1C}
-  .t6{grid-column:span 3;background:var(--bone);color:var(--black)}
-  .t7{grid-column:span 3;background:#1E1E1C;border:2px solid var(--yellow)}
-
-  /* Compare */
-  .compare{background:var(--yellow);color:var(--black);padding:96px 0}
-  .compare h2{font-size:clamp(60px,8vw,130px);max-width:12ch}
-  .vs{display:grid;grid-template-columns:1fr 1fr;margin-top:48px;border:3px solid var(--black)}
-  .vs > div{padding:28px}
-  .vs > div:first-child{background:var(--black);color:var(--bone)}
-  .vs h3{font-family:var(--d);font-size:42px;text-transform:uppercase;font-weight:400;margin-bottom:12px}
-  .vs ul{list-style:none}
-  .vs li{padding:12px 0;border-top:1px solid currentColor;font-weight:600;display:flex;gap:12px}
-  .vs li::before{content:"✓";font-weight:800;color:var(--yellow)}
-  .vs > div:last-child li::before{content:"✕";color:var(--red)}
-  .vs > div:last-child li{opacity:.75}
-
-  /* Numbers */
-  .nums{padding:80px 0;border-bottom:2px solid var(--bone)}
-  .nums .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-  .nums b{font-family:var(--d);font-size:clamp(80px,10vw,160px);line-height:.85;color:var(--yellow);display:block;font-weight:400}
-  .nums span{font-weight:600;color:var(--grey)}
-
-  /* Contact */
-  .contact{padding:96px 0 40px}
-  .contact h2{font-size:clamp(80px,15vw,250px)}
-  .contact h2 a:hover{color:var(--yellow)}
-  .contact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:56px;padding-top:24px;border-top:2px solid var(--bone)}
-  .contact-row small{display:block;color:var(--grey);font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;margin-bottom:8px}
-  .contact-row p{font-size:20px;font-weight:600}
-  .fine{margin-top:72px;display:flex;justify-content:space-between;color:var(--grey);font-size:14px;flex-wrap:wrap;gap:12px}
-
-  @media (max-width:960px){
-    header nav{display:none}
-    .hero-row,.manifesto .wrap,.vs{grid-template-columns:1fr}
-    .hero-row .right{justify-content:flex-start}
-    .grid{grid-template-columns:1fr 1fr}
-    .t1,.t2,.t3,.t4,.t5,.t6,.t7{grid-column:span 2}
-    .t3,.t4{grid-column:span 1}
-    .t1 h3{font-size:72px}
-    .nums .wrap,.contact-row{grid-template-columns:1fr 1fr}
-  }
-  @media (max-width:560px){
-    .wrap{padding:0 20px}
-    .t3,.t4{grid-column:span 2}
-    .nums .wrap,.contact-row{grid-template-columns:1fr}
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800;900&amp;family=Questrial&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-
-<header><div class="wrap">
-  <a class="logo" href="#">GOLD<span>LINE</span></a>
-  <nav><a href="#why">Why originals</a><a href="#range">Range</a><a href="#compare">Compare</a><a href="#contact">Contact</a></nav>
-  <a class="cta" href="#contact">Get a quote</a>
-</div></header>
-
-<section class="hero"><div class="wrap">
-  <h1 class="d">Originals.</h1>
-  <div class="nots"><span>Compatibles</span><span>Refills</span><span>Refurbished</span></div>
-  <div class="hero-row">
-    <p>Since 1993, Goldline has sold one kind of product: <b>the real thing.</b> Original printers, cartridges, computers and storage, straight from the makers, with the warranties intact.</p>
-    <div class="right"><a class="cta" href="#contact">Get a bulk quote →</a><a class="cta out" href="#range">See the range</a></div>
+<body class="page-index">
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Goldline home"><img src="../assets/logo-white.png" alt="Goldline" width="160" height="39"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><b>Menu</b></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+          <li class="active"><a href="index.html">Home</a></li>
+          <li ><a href="about.html">About</a></li>
+          <li class="has-sub ">
+            <a href="products.html">Products</a>
+            <ul class="sub">
+<li><a href="printers.html">Printers &amp; copiers</a></li><li><a href="cartridges.html">Toner &amp; ink cartridges</a></li><li><a href="computers.html">Laptops &amp; desktops</a></li><li><a href="mobiles.html">Mobiles &amp; tablets</a></li><li><a href="storage.html">Storage &amp; memory</a></li><li><a href="bags.html">Laptop bags &amp; backpacks</a></li><li><a href="paper.html">Copier &amp; specialty paper</a></li>            </ul>
+          </li>
+          <li ><a href="why-original.html">Why original</a></li>
+          <li ><a href="clients.html">Clients</a></li>
+          <li ><a href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html">Get a quote</a>
+    </nav>
   </div>
-</div></section>
+</header>
 
-<div class="marquee" aria-label="Authorised brands"><div>
-  <span>HP</span><span class="dot">●</span><span>Canon</span><span class="dot">●</span><span>Brother</span><span class="dot">●</span><span>Xerox</span><span class="dot">●</span><span>Samsung</span><span class="dot">●</span><span>Microsoft</span><span class="dot">●</span><span>Seagate</span><span class="dot">●</span><span>Targus</span><span class="dot">●</span>
-  <span>HP</span><span class="dot">●</span><span>Canon</span><span class="dot">●</span><span>Brother</span><span class="dot">●</span><span>Xerox</span><span class="dot">●</span><span>Samsung</span><span class="dot">●</span><span>Microsoft</span><span class="dot">●</span><span>Seagate</span><span class="dot">●</span><span>Targus</span><span class="dot">●</span>
-</div></div>
-
-<section class="manifesto" id="why"><div class="wrap">
-  <h2 class="d">Fake ink is <em>expensive.</em></h2>
-  <ol class="rules">
-    <li><b>We only stock originals.</b>Every cartridge, printer and drive comes through authorised OEM channels. That has been our rule for 33 years.</li>
-    <li><b>Two warranties, not zero.</b>Everything is backed by the manufacturer and by Goldline. If something fails, you have someone to call.</li>
-    <li><b>Ready stock, real fast.</b>Three offices and four godowns in Mumbai mean most orders leave the same day.</li>
-    <li><b>Honest pricing.</b>Fair, transparent dealing with every client, vendor and principal. No surprises on the invoice.</li>
-  </ol>
-</div></section>
-
-<section class="products" id="range"><div class="wrap">
-  <div class="head"><h2 class="d">The range</h2><a class="cta" href="#contact">Ask for a price list</a></div>
-  <div class="grid">
-    <div class="tile t1"><h3>Toner &amp;<br>ink cartridges</h3><p>Original HP, Canon, Brother, Xerox and Epson consumables, stocked in volume.</p><span class="n">01</span></div>
-    <div class="tile t2"><h3>Printers</h3><p>Laser, inkjet and multifunction, from desktop to department.</p><span class="n">02</span></div>
-    <div class="tile t3"><h3>Laptops &amp; desktops</h3><p>Business machines from HP, Dell and Lenovo.</p><span class="n">03</span></div>
-    <div class="tile t4"><h3>Storage</h3><p>Seagate drives, pen drives and memory cards.</p><span class="n">04</span></div>
-    <div class="tile t5"><h3>Licences</h3><p>Genuine Microsoft Windows, Office and OS licences.</p><span class="n">05</span></div>
-    <div class="tile t6"><h3>Paper</h3><p>Copier, inkjet and specialty paper by the ream or by the pallet.</p><span class="n">06</span></div>
-    <div class="tile t7"><h3>Bags &amp; accessories</h3><p>Targus laptop bags, backpacks and desk accessories.</p><span class="n">07</span></div>
+<main id="main">
+<section class="o-hero">
+  <div class="wrap">
+    <h1>Originals.</h1>
+    <div class="o-nots" aria-label="We never sell compatibles, refills or refurbished products"><span>Compatibles</span><span>Refills</span><span>Refurbished</span></div>
+    <div class="o-row">
+      <p>Since 1993, Goldline has sold one kind of product: <b>the real thing.</b> Original printers, cartridges, computers and storage, straight from the makers, with warranties intact.</p>
+      <div class="acts"><a class="btn btn-primary" href="contact.html">Get a bulk quote →</a><a class="btn btn-ghost" href="products.html">See the range</a></div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section class="compare" id="compare"><div class="wrap">
-  <h2 class="d">Original vs. "almost."</h2>
-  <div class="vs">
-    <div><h3>Goldline original</h3><ul>
-      <li>Full manufacturer warranty on cartridge and printer</li>
-      <li>Rated page yield you can budget for</li>
-      <li>Consistent, sharp print quality</li>
-      <li>GST invoice from an authorised distributor</li>
-    </ul></div>
-    <div><h3>Compatible / refill</h3><ul>
-      <li>Can void your printer's warranty</li>
-      <li>Unpredictable yield and leaks</li>
-      <li>Faded, streaky output</li>
-      <li>No one to call when it fails</li>
-    </ul></div>
+<div class="o-marquee" aria-label="Authorised brands">
+  <div class="o-track">
+<img src="../assets/brands/hp.png" alt="HP"><img src="../assets/brands/canon.png" alt="Canon"><img src="../assets/brands/brother.png" alt="Brother"><img src="../assets/brands/xerox.png" alt="Xerox"><img src="../assets/brands/samsung.png" alt="Samsung"><img src="../assets/brands/microsoft.png" alt="Microsoft"><img src="../assets/brands/seagate.png" alt="Seagate"><img src="../assets/brands/hp.png" alt="HP"><img src="../assets/brands/canon.png" alt="Canon"><img src="../assets/brands/brother.png" alt="Brother"><img src="../assets/brands/xerox.png" alt="Xerox"><img src="../assets/brands/samsung.png" alt="Samsung"><img src="../assets/brands/microsoft.png" alt="Microsoft"><img src="../assets/brands/seagate.png" alt="Seagate">  </div>
+</div>
+
+<section class="o-manifesto">
+  <div class="wrap">
+    <h2>Fake ink is <em>expensive.</em></h2>
+    <ol class="o-rules">
+      <li><b>We only stock originals.</b>Every cartridge, printer and drive comes through authorised OEM channels. That has been our rule for 33 years.</li>
+      <li><b>Two warranties, not zero.</b>Everything is backed by the manufacturer and by Goldline. If something fails, you have someone to call.</li>
+      <li><b>Ready stock, real fast.</b>Three offices and four godowns in Mumbai mean most orders leave the same day.</li>
+      <li><b>Honest pricing.</b>Fair, transparent dealing with every client, vendor and principal. No surprises on the invoice.</li>
+    </ol>
   </div>
-</div></section>
+</section>
 
-<section class="nums"><div class="wrap">
-  <div><b>1993</b><span>Supplying offices since</span></div>
-  <div><b>7+</b><span>OEM authorisations</span></div>
+<section class="o-range">
+  <div class="wrap">
+    <div class="o-head"><h2>The range</h2><a class="btn btn-primary" href="products.html">All products →</a></div>
+    <div class="o-grid">
+      <a class="o-tile o-t1" href="cartridges.html">
+        <span class="n">01</span>
+        <div><h3>Toner &amp; ink cartridges</h3><p>Original toner and ink for every major printer brand, held in ready stock.</p></div>
+        <img src="../assets/tiles/cartridges.jpg" alt="">
+      </a>
+      <a class="o-tile o-t2" href="printers.html">
+        <span class="n">02</span>
+        <div><h3>Printers &amp; copiers</h3><p>Laser, inkjet and multifunction printers for desks and departments.</p></div>
+        <img src="../assets/tiles/printers.jpg" alt="">
+      </a>
+      <a class="o-tile o-t3" href="computers.html">
+        <span class="n">03</span>
+        <div><h3>Laptops &amp; desktops</h3><p>Business laptops, desktops and all-in-ones from HP, Dell and Lenovo.</p></div>
+        <img src="../assets/tiles/computers.jpg" alt="">
+      </a>
+      <a class="o-tile o-t4" href="storage.html">
+        <span class="n">04</span>
+        <div><h3>Storage &amp; memory</h3><p>Seagate internal and external drives, pen drives and memory cards.</p></div>
+        <img src="../assets/tiles/storage.jpg" alt="">
+      </a>
+      <a class="o-tile o-t5" href="mobiles.html">
+        <span class="n">05</span>
+        <div><h3>Mobiles &amp; tablets</h3><p>Apple and Samsung phones and tablets for teams of any size.</p></div>
+        <img src="../assets/tiles/mobiles.jpg" alt="">
+      </a>
+      <a class="o-tile o-t6" href="paper.html">
+        <span class="n">06</span>
+        <div><h3>Copier &amp; specialty paper</h3><p>Copier, inkjet and specialty paper by the ream or by the carton.</p></div>
+        <img src="../assets/tiles/paper.jpg" alt="">
+      </a>
+      <a class="o-tile o-t7" href="bags.html">
+        <span class="n">07</span>
+        <div><h3>Laptop bags &amp; backpacks</h3><p>Targus laptop cases, messengers and backpacks.</p></div>
+        <img src="../assets/tiles/bags.jpg" alt="">
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="o-compare">
+  <div class="wrap">
+    <h2>Original vs. “almost.”</h2>
+    <div class="compare">
+      <div class="compare-col good"><h3>Goldline original</h3><ul><li>Full manufacturer warranty on cartridge and printer</li><li>Rated page yield you can budget for</li><li>Consistent, sharp print quality</li><li>GST invoice from an authorised distributor</li></ul></div>
+      <div class="compare-col bad"><h3>Compatible / refill</h3><ul><li>Can void your printer's warranty</li><li>Unpredictable yield and leaks</li><li>Faded, streaky output</li><li>No one to call when it fails</li></ul></div>
+    </div>
+    <p style="margin-top:36px"><a class="btn btn-ghost" href="why-original.html" style="border-color:#0B1A10;color:#0B1A10">Why originals matter →</a></p>
+  </div>
+</section>
+
+<section class="o-nums">
+  <div class="wrap"><div class="stats">
+  <div><b>1993</b><span>Established in Mumbai</span></div>
+  <div><b>33</b><span>Years in business</span></div>
+  <div><b>3</b><span>Sales offices</span></div>
   <div><b>4</b><span>Godowns of ready stock</span></div>
-  <div><b>0</b><span>Compatibles ever sold</span></div>
-</div></section>
+</div>
+</div>
+</section>
 
-<section class="contact" id="contact"><div class="wrap">
-  <h2 class="d"><a href="mailto:enquiry@goldline.in">Get the<br>real thing →</a></h2>
-  <div class="contact-row">
-    <div><small>Call</small><p><a href="tel:+912242131000">022 4213 1000</a><br><a href="tel:+919029367707">+91 90293 67707</a></p></div>
-    <div><small>Write</small><p><a href="mailto:enquiry@goldline.in">enquiry@goldline.in</a></p></div>
-    <div><small>Visit</small><p>Arun Chambers, Basement No. 17, Tardeo, Mumbai Central (W), Mumbai 400034</p></div>
+<section class="section">
+  <div class="wrap">
+    <div class="o-head"><h2 style="font-size:clamp(48px,6vw,90px)">Clients say</h2><a class="btn btn-ghost" href="clients.html">All testimonials</a></div>
+    <div class="quotes">
+  <figure class="quote"><blockquote>“We wanted our bank to buy IT products from professionals rather than local dealers. We started Goldline on a small trial order. They kept their word on quality and service, and we moved our contract to them.”</blockquote><figcaption><b>Director</b>Banking sector client</figcaption></figure>
+  <figure class="quote"><blockquote>“They understood a complex order and delivered everything we asked for, on time. Their quotation came in well below the market, and the team work was excellent.”</blockquote><figcaption><b>Procurement lead</b>Corporate client</figcaption></figure>
+  <figure class="quote"><blockquote>“I do not trust easily with my own company. Once we started buying from Goldline, every product was 100% original. We now bring them all our IT requirements.”</blockquote><figcaption><b>Owner</b>SME client</figcaption></figure>
+</div>
+
   </div>
-  <div class="fine"><span>© Goldline I Tech Solutions Pvt. Ltd.</span><span>Authorised distributor · Mumbai · Est. 1993</span></div>
-</div></section>
+</section>
 
+<section class="cta-band">
+  <div class="wrap">
+    <div><h2>Get the real thing.</h2><p>Send your list of models and quantities. Pricing and availability within one working day.</p></div>
+    <div class="cta-actions"><a class="btn btn-primary" href="contact.html">Get a quote</a><a class="btn btn-ghost" href="tel:+912242131000">Call 022 4213 1000</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="f-brand">
+      <a href="index.html"><img src="../assets/logo-white.png" alt="Goldline" width="150" height="36"></a>
+      <p>Goldline I Tech Solutions Pvt. Ltd.. Authorised distributor of original IT products in Mumbai since 1993.</p>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <ul><li><a href="printers.html">Printers &amp; copiers</a></li><li><a href="cartridges.html">Toner &amp; ink cartridges</a></li><li><a href="computers.html">Laptops &amp; desktops</a></li><li><a href="mobiles.html">Mobiles &amp; tablets</a></li><li><a href="storage.html">Storage &amp; memory</a></li><li><a href="bags.html">Laptop bags &amp; backpacks</a></li><li><a href="paper.html">Copier &amp; specialty paper</a></li></ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="why-original.html">Why original</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="contact.html">Request a quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <address>Arun Chambers, Basement No. 17<br>Tardeo, Mumbai Central (W)<br>Mumbai 400034</address>
+      <p><a href="tel:+912242131000">022 4213 1000</a><br><a href="tel:+919029367707">+91 90293 67707</a><br><a href="mailto:enquiry@goldline.in">enquiry@goldline.in</a></p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© Goldline I Tech Solutions Pvt. Ltd.</span>
+    <span>Originals only · Est. 1993 · Tardeo, Mumbai</span>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>

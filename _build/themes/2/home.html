@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+<section class="o-hero">
+  <div class="wrap">
+    <h1>Originals.</h1>
+    <div class="o-nots" aria-label="We never sell compatibles, refills or refurbished products"><span>Compatibles</span><span>Refills</span><span>Refurbished</span></div>
+    <div class="o-row">
+      <p>Since 1993, Goldline has sold one kind of product: <b>the real thing.</b> Original printers, cartridges, computers and storage, straight from the makers, with warranties intact.</p>
+      <div class="acts"><a class="btn btn-primary" href="contact.html">Get a bulk quote →</a><a class="btn btn-ghost" href="products.html">See the range</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="o-marquee" aria-label="Authorised brands">
+  <div class="o-track">
+    {% for _ in range(2) %}{% for b in site.brands %}<img src="../assets/brands/{{ b }}.png" alt="{{ site.brand_names[b] }}">{% endfor %}{% endfor %}
+  </div>
+</div>
+
+<section class="o-manifesto">
+  <div class="wrap">
+    <h2>Fake ink is <em>expensive.</em></h2>
+    <ol class="o-rules">
+      <li><b>We only stock originals.</b>Every cartridge, printer and drive comes through authorised OEM channels. That has been our rule for {{ site.years }} years.</li>
+      <li><b>Two warranties, not zero.</b>Everything is backed by the manufacturer and by Goldline. If something fails, you have someone to call.</li>
+      <li><b>Ready stock, real fast.</b>Three offices and four godowns in Mumbai mean most orders leave the same day.</li>
+      <li><b>Honest pricing.</b>Fair, transparent dealing with every client, vendor and principal. No surprises on the invoice.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="o-range">
+  <div class="wrap">
+    <div class="o-head"><h2>The range</h2><a class="btn btn-primary" href="products.html">All products →</a></div>
+    <div class="o-grid">
+      {% set order = ['cartridges','printers','computers','storage','mobiles','paper','bags'] %}
+      {% for s in order %}{% set c = cat_map[s] %}
+      <a class="o-tile o-t{{ loop.index }}" href="{{ c.slug }}.html">
+        <span class="n">{{ '%02d'|format(loop.index) }}</span>
+        <div><h3>{{ c.long }}</h3><p>{{ c.short }}</p></div>
+        <img src="../assets/tiles/{{ c.tile }}.jpg" alt="">
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="o-compare">
+  <div class="wrap">
+    <h2>Original vs. “almost.”</h2>
+    <div class="compare">
+      <div class="compare-col good"><h3>Goldline original</h3><ul><li>Full manufacturer warranty on cartridge and printer</li><li>Rated page yield you can budget for</li><li>Consistent, sharp print quality</li><li>GST invoice from an authorised distributor</li></ul></div>
+      <div class="compare-col bad"><h3>Compatible / refill</h3><ul><li>Can void your printer's warranty</li><li>Unpredictable yield and leaks</li><li>Faded, streaky output</li><li>No one to call when it fails</li></ul></div>
+    </div>
+    <p style="margin-top:36px"><a class="btn btn-ghost" href="why-original.html" style="border-color:#0B1A10;color:#0B1A10">Why originals matter →</a></p>
+  </div>
+</section>
+
+<section class="o-nums">
+  <div class="wrap">{{ ui.stats(site) }}</div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="o-head"><h2 style="font-size:clamp(48px,6vw,90px)">Clients say</h2><a class="btn btn-ghost" href="clients.html">All testimonials</a></div>
+    {{ ui.quotes(testimonials) }}
+  </div>
+</section>
+
+{{ ui.cta_band('Get the real thing.', 'Send your list of models and quantities. Pricing and availability within one working day.', 'Get a quote') }}
+{% endblock %}

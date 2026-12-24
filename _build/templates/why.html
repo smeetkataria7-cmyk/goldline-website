@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+{{ ui.page_hero('Why original', 'Refills and compatibles look cheaper on the shelf. Over the life of a printer, they usually cost more.', eyebrow='The case for genuine supplies', image='../assets/tiles/original.jpg') }}
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">What the testing shows</p><h2>Originals simply perform better</h2></div>
+    <div class="values four">
+      {% for t, d in original_points %}
+      <div class="value"><span class="value-num">{{ '%02d'|format(loop.index) }}</span><h3>{{ t }}</h3><p>{{ d }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Side by side</p><h2>Original vs. compatible or refill</h2></div>
+    <div class="compare">
+      <div class="compare-col good">
+        <h3>Goldline original</h3>
+        <ul><li>Full manufacturer warranty on cartridge and printer</li><li>Rated page yield you can budget for</li><li>Consistent, sharp print quality</li><li>GST invoice from an authorised distributor</li><li>Sealed OEM packaging with security labels</li></ul>
+      </div>
+      <div class="compare-col bad">
+        <h3>Compatible / refill</h3>
+        <ul><li>Can void your printer's warranty</li><li>Unpredictable yield, leaks and early failure</li><li>Faded, streaky output</li><li>No one accountable when it fails</li><li>Hard to verify what's inside</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div><p class="eyebrow">Our policy</p><h2>Three things we have never stocked</h2></div>
+    <div>{{ ui.policy() }}</div>
+  </div>
+</section>
+
+{{ ui.cta_band('Switch to originals', 'Tell us which printers you run. We will quote original cartridges and show you the cost per page.') }}
+{% endblock %}

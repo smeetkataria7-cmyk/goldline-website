@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+{{ ui.page_hero('Products', 'Seven categories of original IT products, all from authorised channels and covered by the manufacturer\'s warranty.', eyebrow='The full range') }}
+
+<section class="section">
+  <div class="wrap">
+    {{ ui.cat_grid(cats) }}
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Also available</p>
+      <h2>Software licences</h2>
+    </div>
+    <div class="prose">
+      <p>Genuine Microsoft Windows, Office and OS licences for new machines and upgrades, supplied with proper documentation for your audits.</p>
+      <p><a class="btn btn-primary" href="contact.html?need={{ 'Microsoft licences'|urlencode }}">Ask about licences</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">Authorised by the makers</p><h2>Brands we distribute</h2></div>
+    {{ ui.brand_row(site, theme.brand_variant) }}
+  </div>
+</section>
+
+{{ ui.cta_band('Can\'t find a model?', 'We list popular models here, but supply far more. Send us the part number and we will check stock.') }}
+{% endblock %}

@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+<section class="d-hero">
+  <div class="d-sun" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Tardeo · Mumbai Central · Since 1993</p>
+    <h1>The genuine article, <em>always.</em></h1>
+    <p class="lead">For over three decades, Mumbai's offices have trusted Goldline for original printers, cartridges and computing supplies from the makers they know.</p>
+    <div class="d-acts"><a class="btn btn-primary" href="contact.html">Request a quotation</a><a class="btn btn-ghost" href="products.html">Explore the range</a></div>
+    <div class="d-arches">
+      <div class="d-arch"><b>03</b><span>Offices</span></div>
+      <div class="d-arch img"><img src="../assets/tiles/printers.jpg" alt=""></div>
+      <div class="d-arch mid"><img src="../assets/tiles/cartridges.jpg" alt="Original HP toner cartridges"></div>
+      <div class="d-arch img"><img src="../assets/tiles/computers.jpg" alt=""></div>
+      <div class="d-arch"><b>04</b><span>Godowns</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="d-rule"><i></i></div>
+    <h2 class="d-h2">A house rule we've kept for <em>{{ site.years }} years.</em></h2>
+    <p class="d-intro">Goldline deals in originals only. Every product is backed by its manufacturer and by us, so you never have to wonder what's inside the box.</p>
+    <div class="d-cols">
+      <div><span class="eyebrow">We do not sell</span><s>Compatibles</s><p>No third-party lookalike cartridges.</p></div>
+      <div><span class="eyebrow">We do not sell</span><s>Refills</s><p>No re-inked or re-toned consumables.</p></div>
+      <div><span class="eyebrow">We do not sell</span><s>Refurbished</s><p>No reconditioned hardware.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section d-range">
+  <div class="wrap">
+    <div class="d-rule"><i></i></div>
+    <h2 class="d-h2">The <em>collection</em></h2>
+    {{ ui.cat_grid(cats) }}
+    <p class="center-link"><a class="btn btn-primary" href="products.html" style="background:var(--green);border-color:var(--green);color:var(--cream)">View all products</a></p>
+  </div>
+</section>
+
+<section class="section d-time">
+  <div class="wrap">
+    <div class="d-rule"><i></i></div>
+    <h2 class="d-h2">Three decades on <em>Tardeo Road</em></h2>
+    <div class="d-tl">
+      <div><div class="d-dot"><span>I</span></div><b>1993</b><p>Goldline opens its doors in Mumbai Central.</p></div>
+      <div><div class="d-dot"><span>II</span></div><b>Authorised</b><p>Appointed distributor for HP, Canon, Brother, Xerox, Samsung, Microsoft and Seagate.</p></div>
+      <div><div class="d-dot"><span>III</span></div><b>3 &amp; 4</b><p>Grown to three offices and four godowns of ready stock.</p></div>
+      <div><div class="d-dot"><span>IV</span></div><b>Today</b><p>Still honest, fair and transparent, and still originals only.</p></div>
+    </div>
+    <p class="center-link"><a class="btn btn-primary" href="about.html">Our story</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="d-rule"><i></i></div>
+    <h2 class="d-h2">In the company of <em>good makers</em></h2>
+    <div style="margin-top:56px">{{ ui.brand_row(site, theme.brand_variant) }}</div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="d-rule"><i></i></div>
+    <h2 class="d-h2">Kind words from <em>our clients</em></h2>
+    <div style="margin-top:56px">{{ ui.quotes(testimonials) }}</div>
+  </div>
+</section>
+
+<section class="section d-visit">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Correspondence</p>
+      <h2 class="d-h2" style="margin-bottom:32px">Write to us, or <em>drop by.</em></h2>
+      {{ ui.enquiry_form(site) }}
+    </div>
+    <div class="d-frame">
+      <dl>
+        <dt>Address</dt><dd>{{ site.address|join('<br>'|safe) }}</dd>
+        <dt>Telephone</dt><dd><a href="tel:{{ site.board_tel }}">{{ site.board }}</a><br><a href="tel:{{ site.mobile_tel }}">{{ site.mobile }}</a></dd>
+        <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="mailto:{{ site.sales }}">{{ site.sales }}</a></dd>
+        <dt>Hours</dt><dd>{{ site.hours }}</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+{% endblock %}

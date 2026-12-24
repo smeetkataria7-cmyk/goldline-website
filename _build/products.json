@@ -1,0 +1,1561 @@
+{
+ "printers": [
+  {
+   "title": "HP Printers",
+   "items": [
+    {
+     "name": "HP DeskJet Ink Advantage 3835",
+     "color": "Black",
+     "img": "products/hp1_images.jpg",
+     "specs": [
+      "All-in-One Printer",
+      "2.2 inch Touch",
+      "Print, Copy, Scan, Fax",
+      "5.61 kg Width",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP DeskJet 2131",
+     "color": "White",
+     "img": "products/hp2_images.jpg",
+     "specs": [
+      "All-in-One Printer",
+      "Print, Copy, Scan",
+      "Button LED",
+      "DeskJet 2131",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP Deskjet Ink Advantage 4515",
+     "color": "Black",
+     "img": "products/hp3_images.jpg",
+     "specs": [
+      "Wireless Printer",
+      "Scan, Print, Copy",
+      "Inkjet, 128MB Memory",
+      "2.65 inch CGD Touch",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP LaserJet M1005",
+     "color": "Black & White",
+     "img": "products/hp4_images.jpg",
+     "specs": [
+      "Multi-function Printer",
+      "Scan, Print, Copy",
+      "LaserJet 32MB Memory",
+      "2 inch LCD",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Samsung Printers",
+   "items": [
+    {
+     "name": "Samsung SL-M2876ND/XIP",
+     "color": "White",
+     "img": "products/sam1_images.jpg",
+     "specs": [
+      "Multi-function Printer",
+      "Monochrome",
+      "Print, Copy, Scan",
+      "8 kg LaserjetPro",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Samsung SCX 3401/XIP",
+     "color": "White",
+     "img": "products/sam2_images.jpg",
+     "specs": [
+      "Multi Function Printer",
+      "Print, Copy, Scan",
+      "2 - Digit LED",
+      "100 sheets O/T",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Samsung SL-M2071",
+     "color": "Black Grey",
+     "img": "products/sam3_images.jpg",
+     "specs": [
+      "Multi-function Printer",
+      "Scan, Print, Copy",
+      "2 x 16 Line LCD",
+      "Monochrome",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Samsung ML-1676P",
+     "color": "Black",
+     "img": "products/sam4_images.jpg",
+     "specs": [
+      "Single function Printer",
+      "Printing Method Laser",
+      "100 sheets O/T",
+      "150 pages I/T",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Canon Printers",
+   "items": [
+    {
+     "name": "Canon PIXMA MG3570",
+     "color": "Black",
+     "img": "products/can1_images.jpg",
+     "specs": [
+      "All-in-One Inkjet",
+      "PIXMA",
+      "Print, Copy, Scan",
+      "Contact Image Sensor",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Canon LBP6030B",
+     "color": "Black",
+     "img": "products/can2_images.jpg",
+     "specs": [
+      "Single Function Printer",
+      "Print",
+      "Monochrome",
+      "Laser",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Canon E400",
+     "color": "Black",
+     "img": "products/can3_images.jpg",
+     "specs": [
+      "Multi-function Printer",
+      "Scan, Print, Copy",
+      "Flatbed",
+      "PIXMA",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Canon LBP6030W",
+     "color": "White",
+     "img": "products/can4_images.jpg",
+     "specs": [
+      "Wireless Printer",
+      "Print",
+      "Monochrome",
+      "Laser",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Brothers Printers",
+   "items": [
+    {
+     "name": "Brother HL-1211W",
+     "color": "White & Black",
+     "img": "products/brother1_images.jpg",
+     "specs": [
+      "Single Function Printer",
+      "Monochrome",
+      "Printer",
+      "Laser",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Brother HL-L2321D",
+     "color": "Black",
+     "img": "products/brother2_images.jpg",
+     "specs": [
+      "Single Function Printer",
+      "Print",
+      "Monochrome",
+      "Laser",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Brother DCP-T500w",
+     "color": "Black",
+     "img": "products/brother3_images.jpg",
+     "specs": [
+      "Multi-function Inkjet",
+      "Paper, envelopes",
+      "Inkjet",
+      "InkTank",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Brother DCP-1616NW",
+     "color": "white & black",
+     "img": "products/brother4_images.jpg",
+     "specs": [
+      "Multi-function",
+      "Print",
+      "Monochrome",
+      "Laser",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Epson Printers",
+   "items": [
+    {
+     "name": "Epson L220",
+     "color": "Black",
+     "img": "products/eps1_images.jpg",
+     "specs": [
+      "Multi-function Inkjet",
+      "Print, Copy, Scan",
+      "Flatbed",
+      "Inkjet",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Epson L565",
+     "color": "Black",
+     "img": "products/eps2_images.jpg",
+     "specs": [
+      "Multi-function Printer",
+      "Print",
+      "Color, Monochrome",
+      "Inkjet",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Epson L360",
+     "color": "Black",
+     "img": "products/eps3_images.jpg",
+     "specs": [
+      "Multi-function Inkjet",
+      "Flatbed",
+      "Inkjet",
+      "Contact Image Sensor",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Epson M200",
+     "color": "Black",
+     "img": "products/eps4_images.jpg",
+     "specs": [
+      "Multi-function",
+      "Print, Copy, Scan",
+      "Monochrome",
+      "2 Line LCD",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ricoh Printers",
+   "items": [
+    {
+     "name": "Ricoh SP 210SU",
+     "color": "Black & White",
+     "img": "products/ricoh1_images.jpg",
+     "specs": [
+      "Multi-function Printer",
+      "Print, Copy, Scan",
+      "Flatbed",
+      "Standard Cassette",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Ricoh Aficio SP 200N",
+     "color": "Black & White",
+     "img": "products/ricoh2_images.jpg",
+     "specs": [
+      "Single Function Printer",
+      "Face-Down",
+      "Monochrome",
+      "Laser",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Ricoh - Aficio SP 300DN",
+     "color": "Black & White",
+     "img": "products/ricoh3_images.jpg",
+     "specs": [
+      "Single Function printer",
+      "Paper, Envelop",
+      "Monochrome",
+      "Automatic",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Ricoh Aficio SP 100",
+     "color": "Black & White",
+     "img": "products/ricoh4_images.jpg",
+     "specs": [
+      "Single Function",
+      "Print",
+      "Monochrome",
+      "Laser",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  }
+ ],
+ "computers": [
+  {
+   "title": "HP PC and Laptops",
+   "items": [
+    {
+     "name": "HP 15-ac123tx",
+     "color": "Turbo Silver",
+     "img": "products/hplap1_images.jpg",
+     "specs": [
+      "Core i5 (5th Gen)",
+      "4 GB DDR3 RAM",
+      "1 TB HDD",
+      "Multi-touch Gesture",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP 15-AC178TX T0Z57PA#ACJ",
+     "color": "Silver",
+     "img": "products/hplap2_images.jpg",
+     "specs": [
+      "Intel Core i5 (6th Gen)",
+      "8 GB DDR3 RAM",
+      "1 TB HDD",
+      "8 GB DDR3",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP 15-AC152TX P6L87PA#ACJ",
+     "color": "Turbo Silver",
+     "img": "products/hplap3_images.jpg",
+     "specs": [
+      "Intel Core i5 (6th Gen)",
+      "8 GB DDR3 RAM",
+      "1 TB HDD",
+      "Multi-touch Gesture",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP 15-ac028TX",
+     "color": "Jack Black",
+     "img": "products/hplap4_images.jpg",
+     "specs": [
+      "Intel Core i7 (5th Gen)",
+      "8 GB DDR3 RAM",
+      "1 TB HDD",
+      "Free DOS",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP 18 5201ix",
+     "color": "Black",
+     "img": "products/hpdes1_images.jpg",
+     "specs": [
+      "HD Anti-Glare Widescreen",
+      "HP TrueVision",
+      "HD Webcam megapixel",
+      "Ubuntu",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP All in one 20-r016il",
+     "color": "Black & Silver",
+     "img": "products/hpdes2_images.jpg",
+     "specs": [
+      "19.45 inch HD+ WLED",
+      "Core i3 4th Generation",
+      "2 GB RAM",
+      "500 GB Hard Disk",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP 20-r011il",
+     "color": "Black & Silver",
+     "img": "products/hpdes3_images.jpg",
+     "specs": [
+      "19.45 inch HD+ WLED",
+      "Core i3 4th Generation",
+      "4 GB RAM",
+      "1 TB Hard Disk",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "HP 20- 2311ix All-in-One",
+     "color": "Black & Silver",
+     "img": "products/hpdes4_images.jpg",
+     "specs": [
+      "Vivid Display",
+      "WLED Backlit Display",
+      "Ubuntu",
+      "Slim Tray SuperMulti",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dell PC and Laptops",
+   "items": [
+    {
+     "name": "Dell Inspiron 3551",
+     "color": "Black",
+     "img": "products/delllap1_images.jpg",
+     "specs": [
+      "Pentium Quad Core",
+      "4 GB DDR3 RAM",
+      "500 GB HDD",
+      "Milti-touch Gesture",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Dell Vostro 15 VOSTRO",
+     "color": "Black",
+     "img": "products/delllap2_images.jpg",
+     "specs": [
+      "Core i3 (4th Gen)",
+      "4 GB DDR3 RAM",
+      "1 TB HDD, NA SSD",
+      "100 sheets O/T",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Dell Inspiron 15 3542",
+     "color": "Silver",
+     "img": "products/delllap3_images.jpg",
+     "specs": [
+      "Intel Core i3",
+      "4 GB DDR3 RAM",
+      "500 GB HDD",
+      "Windows 8.1",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Dell Inspiron 5558",
+     "color": "Black Gloss",
+     "img": "products/delllap4_images.jpg",
+     "specs": [
+      "Intel Core i3 (5th Gen)",
+      "4 GB DDR3",
+      "1 TB HDD",
+      "0.9 Megapixel",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Dell Inspiron One 20 3048",
+     "color": "Black",
+     "img": "products/delldes1_images.jpg",
+     "specs": [
+      "HD Webcam megapixel",
+      "HDMI Out",
+      "Windows 8.1",
+      "Core i3 (4th Gen)",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Dell 20 3048 All-in-One",
+     "color": "Black",
+     "img": "products/delldes2_images.jpg",
+     "specs": [
+      "Kensington Lock",
+      "LED Backlit Display",
+      "Anti Glare",
+      "HD Webcam megapixel",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Dell 3010 All-in-One",
+     "color": "Black",
+     "img": "products/delldes3_images.jpg",
+     "specs": [
+      "HD Webcam megapixel",
+      "4-in-1 Card Reader",
+      "Ubuntu",
+      "49.53 cm",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Dell Inspiron 20-3043 Aio-3043",
+     "color": "Black",
+     "img": "products/delldes4_images.jpg",
+     "specs": [
+      "Dell Wireless Keyboard",
+      "Inspiron 20-3043",
+      "Pentium Quad Core",
+      "Intel",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "lenovo PC and laptops",
+   "items": [
+    {
+     "name": "Lenovo G50-30",
+     "color": "Black",
+     "img": "products/lendes1_images.jpg",
+     "specs": [
+      "Pentium Quad Core",
+      "4 GB DDR3 RAM",
+      "500 GB HDD",
+      "Free DOS",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo G G50-80 80E502Q3IH",
+     "color": "Black",
+     "img": "products/len2_images.jpg",
+     "specs": [
+      "Core i3 (5th Gen)",
+      "4 GB DDR3 RAM",
+      "1 TB HDD",
+      "Laser",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo Ideapad 100",
+     "color": "Black Texture",
+     "img": "products/len3_images.jpg",
+     "specs": [
+      "Pentium Quad Core",
+      "4 GB DDR3 RAM",
+      "500 GB HDD",
+      "Non-Intel 1x1 BGN",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo Ideapad Z Z51-70 80K600VWIN",
+     "color": "Black",
+     "img": "products/len4_images.jpg",
+     "specs": [
+      "Lenovo Rescue System",
+      "3D Webcam",
+      "Dolby DS 1.0 Home",
+      "Intel",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo C260 All-in-One",
+     "color": "White",
+     "img": "products/lendes1_images.jpg",
+     "specs": [
+      "Lenovo Assistant",
+      "LED Display",
+      "Windows 8.1",
+      "DVD RW Drive",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo C C20-30",
+     "color": "Black",
+     "img": "products/lendes2_images.jpg",
+     "specs": [
+      "Pentium Dual Core",
+      "Intel",
+      "Intel HD Graphics",
+      "Free DOS",
+      "DVD RW Drive",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo B40-30 All-in-One",
+     "color": "Black",
+     "img": "products/lendes3_images.jpg",
+     "specs": [
+      "Space-Saving Design",
+      "Full HD IPS LED Display",
+      "Intel 6MB",
+      "Windows 8.1",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo C260 All-in-One",
+     "color": "Black",
+     "img": "products/lendes4_images.jpg",
+     "specs": [
+      "Lenovo Rescue System",
+      "LED Display",
+      "Pentium Quad Core",
+      "Stereo Speakers",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lenovo Tabs",
+   "items": [
+    {
+     "name": "Lenovo Tab 2 A7-20",
+     "color": "Black",
+     "img": "products/lentab1_images.jpg",
+     "specs": [
+      "Android v4.4 OS",
+      "2 MP Primary Camera",
+      "7 inch Touchscreen",
+      "1.3 GHz Processor",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo Yoga 2 Tablet Android 8 inch",
+     "color": "Platinum",
+     "img": "products/lentab2_images.jpg",
+     "specs": [
+      "Full HD 1920X1200 Pixels",
+      "Android 4.4(KitKat)",
+      "4G LTE Data",
+      "6400 mAH Battery",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo Yoga Tab 3 10",
+     "color": "Slate Black",
+     "img": "products/lentab3_images.jpg",
+     "specs": [
+      "Android v5.1 OS",
+      "8 MP Rotatable Camera",
+      "10.1 inch Touchscreen",
+      "1.3 GHz Processor",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Lenovo Tab 2 A7-10F",
+     "color": "Black",
+     "img": "products/lentab4_images.jpg",
+     "specs": [
+      "7 inch Display",
+      "8 GB Storage",
+      "8 GB",
+      "Android OS",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  }
+ ],
+ "apple": [
+  {
+   "title": "Apple IPad",
+   "items": [
+    {
+     "name": "Apple IPad Mini 4",
+     "color": "Glod",
+     "img": "products/ipad1_images.jpg",
+     "specs": [
+      "7.9 inch Display",
+      "128 GB Storage",
+      "iOS 9 OS",
+      "1.5 GHz, 2048 MB",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Apple IPad Mini 3",
+     "color": "Gold",
+     "img": "products/ipad2_images.jpg",
+     "specs": [
+      "7.9 inch Touchscreen",
+      "5 MP Primary Camera",
+      "OS 8",
+      "5 MP Primary Camera",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Apple IPad Mini 2 Air",
+     "color": "Silver",
+     "img": "products/ipad3_images.jpg",
+     "specs": [
+      "1.2 MP Secondary Camera",
+      "iOS 8",
+      "8 MP Primary Camera",
+      "9.7 inch Touchscreen",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Apple IPhones",
+   "items": [
+    {
+     "name": "Apple IPhone 6S",
+     "color": "Rose Glod",
+     "img": "products/iphone1_images.jpg",
+     "specs": [
+      "iOS 9",
+      "5.5 inch Touch",
+      "12 MP Camera",
+      "3D Touch ,Live Photos",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Apple IPhone 6S",
+     "color": "Space Grey",
+     "img": "products/iphone2_images.jpg",
+     "specs": [
+      "iOS 9",
+      "4.7 inch Touchscreen",
+      "12 MP Primary Camera",
+      "3D Touch & Live Photos",
+      "1 Year warranty"
+     ]
+    },
+    {
+     "name": "Apple IPhone 5s",
+     "color": "Frost White",
+     "img": "products/iphone3_images.jpg",
+     "specs": [
+      "IOS 9",
+      "FaceTime HD Camera",
+      "Full HD Recording",
+      "8 MP iSight Camera",
+      "1 Year warranty"
+     ]
+    }
+   ]
+  }
+ ],
+ "samsung": [
+  {
+   "title": "Samsung Note",
+   "items": [
+    {
+     "name": "Samsung Galaxy Note 5 64GB",
+     "color": "Glod Platinum",
+     "img": "products/note1_images.jpg",
+     "specs": [
+      "Super AMOLED Display",
+      "4GB RAM + 32GB ROM",
+      "16 MP + 5 MP",
+      "v5.1.1 (Lollipop)",
+      "3000 mAh"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy Note 5 32GB",
+     "color": "Black Sapphire",
+     "img": "products/note2_images.jpg",
+     "specs": [
+      "Super AMOLED Display",
+      "4GB RAM + 32GB ROM",
+      "16 MP + 5 MP",
+      "v5.1 OS (Lollipop)",
+      "3000 mAh"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy Note 4",
+     "color": "Frost White",
+     "img": "products/note3_images.jpg",
+     "specs": [
+      "Quad HD Display",
+      "4G LTE Connectivity",
+      "3220 mAh Battery",
+      "3GB RAM, 32GB ROM",
+      "16 MP Camera"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Basic Phones",
+   "items": [
+    {
+     "name": "Samsung Metro 360",
+     "color": "White",
+     "img": "products/basic1_images.jpg",
+     "specs": [
+      "QVGA, 320 x 240px",
+      "Dual Sim, 2.4 inch",
+      "Li-Ion, 1000 mAh",
+      "64 MB RAM",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Metro B350E",
+     "color": "Black",
+     "img": "products/basic2_images.jpg",
+     "specs": [
+      "Micro SIM, Dual Sim",
+      "2 MP Camera",
+      "2.4 inch, 1200mAh",
+      "32 MB Internal",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Metro B313E",
+     "color": "Black",
+     "img": "products/basic3_images.jpg",
+     "specs": [
+      "Micro SIM, Dual Sim",
+      "0.3 MP Camera",
+      "2 inch, 1000mAh",
+      "1 MB Internal",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Guru Music2",
+     "color": "White",
+     "img": "products/basic4_images.jpg",
+     "specs": [
+      "Dual Sim, GSM",
+      "micro USB, v2",
+      "Li-Ion, 800 mAh",
+      "microSD, upto 16GB",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Guru Plus",
+     "color": "Black",
+     "img": "products/basic5_images.jpg",
+     "specs": [
+      "Guru Plus B110",
+      "Dual Sim, 1.5 inch",
+      "800 mAh, 1.2 MHz",
+      "512 MB RAM, 512 MB",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Guru Plus",
+     "color": "Black",
+     "img": "products/basic6_images.jpg",
+     "specs": [
+      "1.5 inch TFT Screen",
+      "2G Network Support",
+      "Alphanumeric Keypad",
+      "Anti-dust Keypad",
+      "1 Year Warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Samsung Tab",
+   "items": [
+    {
+     "name": "Samsung Galaxy Tab S2",
+     "color": "Black Sapphire",
+     "img": "products/tab1_images.jpg",
+     "specs": [
+      "Super AMOLED Display",
+      "1.9, 1.3 | Octa",
+      "3GB Ram + 32GB Rom",
+      "8 MP Primary Camera",
+      "5870 mAh"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy Tab A",
+     "color": "White, 16 GB, 3G",
+     "img": "products/tab2_images.jpg",
+     "specs": [
+      "8 inch Display",
+      "16 GB Storage",
+      "Android Lollipop",
+      "8-inch Touchscreen",
+      "2 GB, 1.2 GHz"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy Tab 4 7.0",
+     "color": "Midnight Black",
+     "img": "products/tab3_images.jpg",
+     "specs": [
+      "Marvell | PXA1088",
+      "1.2 | Quad, TFT Screen",
+      "2GB RAM + 16GB ROM",
+      "5 MP Camera",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy Tab 3 Neo VE",
+     "color": "Ebony Black",
+     "img": "products/tab4_images.jpg",
+     "specs": [
+      "Android v4.2 OS",
+      "7-inch Touchscreen",
+      "1.2 GHz Processor",
+      "2 MP Primary Camera",
+      "1 Year Warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Samsung Mobiles",
+   "items": [
+    {
+     "name": "Samsung Galaxy Edge Plus",
+     "color": "Silver Titanium",
+     "img": "products/mobile1_images.jpg",
+     "specs": [
+      "Android v5.1 OS",
+      "16 MP Primary Camera",
+      "5 MP Secondary Camera",
+      "5.7 inch Touchscreen",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy S6 32GB",
+     "color": "Black Sapphire",
+     "img": "products/mobile2_images.jpg",
+     "specs": [
+      "16 MP Primary Camera",
+      "Octa Core Processor",
+      "5.1 inch Touchscreen",
+      "Android v5 OS",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy S6 64GB",
+     "color": "Gold Platinum",
+     "img": "products/mobile3_images.jpg",
+     "specs": [
+      "Android v5 OS",
+      "5.1 inch Touchscreen",
+      "16 MP Primary Camera",
+      "Octa Core Processor",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy S6 Edge",
+     "color": "Gold Platinum 32GB",
+     "img": "products/mobile4_images.jpg",
+     "specs": [
+      "Android v5 OS",
+      "16 MP Primary Camera",
+      "5.1 inch Touchscreen",
+      "Octa Core Processor",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy S6 Edge",
+     "color": "White Pearl 64GB",
+     "img": "products/mobile5_images.jpg",
+     "specs": [
+      "16 MP Primary Camera",
+      "5.1 inch Touchscreen",
+      "Android v5 OS",
+      "Octa Core Processor",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy A8",
+     "color": "Midnight Black",
+     "img": "products/mobile6_images.jpg",
+     "specs": [
+      "5 MP Secondary Camera",
+      "Dual Sim (GSM + UMTS)",
+      "Android v4.4 OS",
+      "8 MP Primary Camera",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy A7",
+     "color": "Midnight Black",
+     "img": "products/mobile7_images.jpg",
+     "specs": [
+      "Android v4.4 OS",
+      "13 MP Primary Camera",
+      "5MP Secondary Camera",
+      "5.5 inch AMOLED Screen",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy A5",
+     "color": "Midnight Black",
+     "img": "products/mobile8_images.jpg",
+     "specs": [
+      "Dual Sim (GSM + LTE)",
+      "5 MP Secondary Camera",
+      "Android v4.4 OS",
+      "13 MP Primary Camera",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy A3",
+     "color": "Champagne Gold",
+     "img": "products/mobile9_images.jpg",
+     "specs": [
+      "Dual Sim (GSM + UMTS)",
+      "Android v4.4 OS",
+      "8 MP Primary Camera",
+      "5 MP Secondary Camera",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy J1",
+     "color": "Balck 4GB",
+     "img": "products/mobile10_images.jpg",
+     "specs": [
+      "Dual Sim 3G",
+      "Android v4.4 OS",
+      "5 MP Primary Camera",
+      "2 MP Secondary Camera",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy J1 Ace",
+     "color": "White 4GB",
+     "img": "products/mobile11_images.jpg",
+     "specs": [
+      "Android v4.4 OS",
+      "5 MP Primary Camera",
+      "2 MP Secondary Camera",
+      "Dual Sim (GSM + UMTS)",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy J2",
+     "color": "Black 8GB",
+     "img": "products/mobile12_images.jpg",
+     "specs": [
+      "Android v5.1.1 OS",
+      "5 MP Primary Camera",
+      "Dual Sim (GSM + LTE)",
+      "4.7 inch Touchscreen",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy J7",
+     "color": "Gold 16GB",
+     "img": "products/mobile13_images.jpg",
+     "specs": [
+      "5.5 Inch Display",
+      "Dual SIM (LTE + GSM)",
+      "13 MP |5 MP Camera",
+      "Octa Core Processor",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Galaxy J5",
+     "color": "Black 8GB",
+     "img": "products/mobile14_images.jpg",
+     "specs": [
+      "5 inch Display",
+      "Dual SIM (LTE + GSM)",
+      "13 MP |5 MP Camera",
+      "Octa Core Processor",
+      "2600 mAh Battery"
+     ]
+    },
+    {
+     "name": "Samsung Grand Prime",
+     "color": "White 8Gb",
+     "img": "products/mobile15_images.jpg",
+     "specs": [
+      "8 MP Primary Camera",
+      "5 MP Secondary Camera",
+      "Android v4.4 OS",
+      "Dual Sim (GSM + GSM)",
+      "2600 mAh Battery"
+     ]
+    },
+    {
+     "name": "Samsung Z1",
+     "color": "Black 4Gb",
+     "img": "products/mobile16_images.jpg",
+     "specs": [
+      "Dual Sim",
+      "3.1 MP Primary Camera",
+      "0.3MP Secondary Camera",
+      "Tizen v2.3 OS",
+      "1 Year Warranty"
+     ]
+    }
+   ]
+  }
+ ],
+ "targus": [
+  {
+   "title": "Targus Laptop carry Case",
+   "items": [
+    {
+     "name": "Targus Classic Top Loader Carry Case",
+     "color": "Black",
+     "img": "products/laptopbags1_images.png",
+     "specs": [
+      "14.1 inch Laptop",
+      "630 g",
+      "Classic Top Loader",
+      "Lifetime Warranty"
+     ]
+    },
+    {
+     "name": "Targus Spruce Ecosmart Topload",
+     "color": "Black & Olive Interior",
+     "img": "products/laptopbags2_images.png",
+     "specs": [
+      "15.6 inch Laptop",
+      "Black & Olive Interior",
+      "100% Recycled Polyester",
+      "3-years limited warranty"
+     ]
+    },
+    {
+     "name": "Targus Elite Topload",
+     "color": "Jet Black",
+     "img": "products/laptopbags3_images.png",
+     "specs": [
+      "16 inch Laptop",
+      "Nylon, Neoprene",
+      "0.20 kg",
+      "Limited Warranty"
+     ]
+    },
+    {
+     "name": "Targus Spruce Ecosmart Messenger",
+     "color": "Jet Black",
+     "img": "products/laptopbags4_images.png",
+     "specs": [
+      "15.6 inch Laptop",
+      "100% Recycled Polyester",
+      "1.1 kg",
+      "3-years limited warranty"
+     ]
+    },
+    {
+     "name": "Targus Revolution Topload TSA",
+     "color": "Black",
+     "img": "products/laptopbags5_images.png",
+     "specs": [
+      "14 inch laptops",
+      "Black",
+      "1.22 kg 2.70 lbs",
+      "Limited Warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Targus Backpacks",
+   "items": [
+    {
+     "name": "Targus Pulse Laptop Backpack",
+     "color": "Black",
+     "img": "products/backpacks1_images.png",
+     "specs": [
+      "15.6 inch",
+      "Polyester",
+      "0.82 kg",
+      "3 Year Warranty"
+     ]
+    },
+    {
+     "name": "Targus Trek Backpack",
+     "color": "Black",
+     "img": "products/backpacks2_images.png",
+     "specs": [
+      "16 inch Laptop",
+      "Polyester",
+      "399.16 g",
+      "3 Year Warranty"
+     ]
+    },
+    {
+     "name": "Targus Motor Backpack",
+     "color": "Black",
+     "img": "products/backpacks3_images.png",
+     "specs": [
+      "16 inch Laptop",
+      "600D Polyester Cordura",
+      "399.16 g",
+      "3 Year Warranty"
+     ]
+    },
+    {
+     "name": "Targus Spruce EcoSmart Backpack",
+     "color": "Black",
+     "img": "products/backpacks4_images.png",
+     "specs": [
+      "15.6 inch Laptop",
+      "Black & Olive Interior",
+      "100% Recycled Polyester",
+      "3 Year Warranty"
+     ]
+    },
+    {
+     "name": "Targus Terra Backpack",
+     "color": "Black",
+     "img": "products/backpacks5_images.png",
+     "specs": [
+      "15.6 inch Laptop",
+      "Nylon",
+      "0.98 kg",
+      "3 Year Warranty"
+     ]
+    },
+    {
+     "name": "Targus Legend Notebook IQ",
+     "color": "Black A201",
+     "img": "products/backpacks6_images.png",
+     "specs": [
+      "16 inch Laptop",
+      "1680D polyester material",
+      "2 Compartments",
+      "1 year warranty"
+     ]
+    }
+   ]
+  }
+ ],
+ "seagate": [
+  {
+   "title": "Seagate External HDD",
+   "items": [
+    {
+     "name": "Seagate Backup Plus",
+     "color": "Blue",
+     "img": "products/external1_images.png",
+     "specs": [
+      "1 TB Hard Disk",
+      "Portable",
+      "224g",
+      "USB3.0",
+      "3 Years Warranty"
+     ]
+    },
+    {
+     "name": "Seagate Backup Plus",
+     "color": "Red",
+     "img": "products/external2_images.png",
+     "specs": [
+      "1TB External Hard Disk",
+      "USB3.0",
+      "224g",
+      "3-year warranty"
+     ]
+    },
+    {
+     "name": "Seagate Slim Portable",
+     "color": "Black",
+     "img": "products/external3_images.png",
+     "specs": [
+      "500GB Hard Disk",
+      "Slim Portable",
+      "150g,USB3.0",
+      "3 years Warranty"
+     ]
+    },
+    {
+     "name": "Seagate 500 GB Go Flex Pro",
+     "color": "Black",
+     "img": "products/external4_images.png",
+     "specs": [
+      "500GB Hard Disk",
+      "320g,USB3.0",
+      "Upto3.0 Gbps(USB)",
+      "2 Years Warranty"
+     ]
+    },
+    {
+     "name": "Seagate Slim Portable Drive",
+     "color": "Black",
+     "img": "products/external5_images.png",
+     "specs": [
+      "Mac 500GB HDD",
+      "Up to 64 Mbps,USB3.0",
+      "321g",
+      "2 Years Warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Seagate Internal HDD",
+   "items": [
+    {
+     "name": "Seagate Barracuda",
+     "color": "ST500DM002",
+     "img": "products/internal1_images.png",
+     "specs": [
+      "500GB Hard Drive",
+      "3.5inch HDD",
+      "415g",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "Seagate Sata Drive Laptop",
+     "color": "ST9120823AS",
+     "img": "products/internal2_images.png",
+     "specs": [
+      "Sata Drive",
+      "Laptop",
+      "HDD",
+      "Sata 3.0Gbps",
+      "2 Years"
+     ]
+    },
+    {
+     "name": "Seagate Momentus Thin",
+     "color": "ST320LT012",
+     "img": "products/internal3_images.png",
+     "specs": [
+      "320GB",
+      "2.5inch HDD",
+      "320GB",
+      "95g",
+      "2 Yrs Warranty"
+     ]
+    },
+    {
+     "name": "Seagate 600",
+     "color": "ST120HM001",
+     "img": "products/internal4_images.png",
+     "specs": [
+      "120 GB SSD",
+      "Mac OS",
+      "2.5inch SSD",
+      "670.17g",
+      "2 Years Warranty"
+     ]
+    },
+    {
+     "name": "Seagate Solid State Hybrid Drive",
+     "color": "ST1000LM014",
+     "img": "products/internal5_images.png",
+     "specs": [
+      "Service Type\tCarry",
+      "Solid State Hybrid 9.5mm",
+      "HDD",
+      "Sata 6.0Gbps",
+      "2 Years Replacement"
+     ]
+    },
+    {
+     "name": "Seagate Momentus",
+     "color": "ST9250421AS",
+     "img": "products/internal6_images.png",
+     "specs": [
+      "250GB Laptop Hard Drive",
+      "2.5inch HDD",
+      "250GB",
+      "110g",
+      "1 year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pendrive",
+   "items": [
+    {
+     "name": "Sandisk Cruzer Blade",
+     "color": "Multicolor",
+     "img": "products/pen1_images.jpg",
+     "specs": [
+      "16GB",
+      "Ultra Portable",
+      "2.50g",
+      "Standard Flash",
+      "1 Year Warranty"
+     ]
+    },
+    {
+     "name": "SanDisk Ultra",
+     "color": "Black",
+     "img": "products/pen2_images.jpg",
+     "specs": [
+      "16GB",
+      "Flash Drive",
+      "Windows7",
+      "High Speed",
+      "2 Years Replacement"
+     ]
+    },
+    {
+     "name": "Sony USM16GR/BZ",
+     "color": "Black",
+     "img": "products/pen3_images.jpg",
+     "specs": [
+      "16GB",
+      "USB2.0 i",
+      "Utility Pendrive",
+      "Standard Flash",
+      "2 Yrs Domestic Warranty"
+     ]
+    },
+    {
+     "name": "SanDisk Ultra Dual",
+     "color": "Black, Red",
+     "img": "products/pen4_images.jpg",
+     "specs": [
+      "32GB",
+      "Case Material Plastic",
+      "OS Supported",
+      "Physically Damage",
+      "2 Years Warranty"
+     ]
+    },
+    {
+     "name": "HP V 215 B",
+     "color": "Multicolor",
+     "img": "products/pen5_images.jpg",
+     "specs": [
+      "8GB",
+      "Utility Pendrive",
+      "Metal",
+      "5.3g",
+      "2 Years Replacement"
+     ]
+    },
+    {
+     "name": "HP V-220 W",
+     "color": "Silver",
+     "img": "products/pen6_images.jpg",
+     "specs": [
+      "Utility Pendrive",
+      "6.2g",
+      "V-220W 16GB",
+      "6.2g",
+      "2 year warranty"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Memory Card",
+   "items": [
+    {
+     "name": "SanDisk Ultra",
+     "color": "MicroSDHC",
+     "img": "products/memory1_images.jpg",
+     "specs": [
+      "16GB",
+      "Class10",
+      "48 MB/s",
+      "UHS-I Technology",
+      "7Years Warranty"
+     ]
+    },
+    {
+     "name": "SanDisk",
+     "color": "MicroSDHC",
+     "img": "products/memory2_images.jpg",
+     "specs": [
+      "Class4",
+      "8GB",
+      "Water-proof",
+      "Temperature-proof",
+      "5Years Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Evo",
+     "color": "MicroSDHC",
+     "img": "products/memory3_images.jpg",
+     "specs": [
+      "16GB",
+      "Class10",
+      "48MB/s",
+      "Water-proof",
+      "10 Years Warranty"
+     ]
+    },
+    {
+     "name": "Samsung Evo Plus",
+     "color": "MicroSDHC",
+     "img": "products/memory4_images.jpg",
+     "specs": [
+      "32GB",
+      "Class10",
+      "80MB/s",
+      "0.5g",
+      "10Years Warranty"
+     ]
+    },
+    {
+     "name": "SanDisk Ultra",
+     "color": "MicroSDHC",
+     "img": "products/memory5_images.jpg",
+     "specs": [
+      "32GB",
+      "Class1048",
+      "UHS-I Technology",
+      "Water-proof",
+      "7YearsReplacement"
+     ]
+    },
+    {
+     "name": "SanDisk Ultra",
+     "color": "MicroSDHC",
+     "img": "products/memory6_images.jpg",
+     "specs": [
+      "16 GB",
+      "Class1080",
+      "80 MB/s",
+      "UHS-I Technology",
+      "10Years warranty"
+     ]
+    }
+   ]
+  }
+ ]
+}

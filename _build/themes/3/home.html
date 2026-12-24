@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+<section class="g-hero">
+  <div class="wrap">
+    <div>
+      <h1>In stock.<br><span>Out today.</span></h1>
+      <p>Original toner, ink, printers, computers and storage, held in four Mumbai godowns and dispatched to your office the same day.</p>
+      <div class="g-acts"><a class="btn btn-primary" href="contact.html">Get a bulk quote →</a><a class="btn btn-ghost" href="products.html">Browse the stock</a></div>
+    </div>
+    <div class="g-label" aria-label="Sample Goldline shipping label">
+      <div class="g-lhead"><img src="../assets/logo.png" alt="Goldline"><span>GL-1993-0001</span></div>
+      <div class="g-lrow"><div><div class="g-k">From</div><div class="g-v">Goldline · Godown 04<br>Tardeo, Mumbai</div></div><div><div class="g-k">To</div><div class="g-v">Your office<br>Anywhere in India</div></div></div>
+      <div class="g-lbig"><div><div class="g-k">Contents</div><div class="g-v">HP 88A × 40</div><span class="g-badge">Original · OEM sealed</span></div><img src="../assets/tiles/cartridges.jpg" alt=""></div>
+      <div class="g-lrow"><div><div class="g-k">Status</div><div class="g-v">Ex-stock</div></div><div><div class="g-k">Dispatch</div><div class="g-v">Today</div></div></div>
+      <div class="g-barcode"></div>
+      <div class="g-lfoot"><span>Authorised distributor</span><span>Handle with care</span></div>
+      <div class="g-sticker">100% original</div>
+    </div>
+  </div>
+</section>
+
+<div class="g-ticker"><div class="wrap">
+  <div><b>04</b><span>Godowns in Mumbai</span></div>
+  <div><b>03</b><span>Sales offices</span></div>
+  <div><b>1993</b><span>Shipping since</span></div>
+  <div><b>100%</b><span>OEM original stock</span></div>
+</div></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="g-sh"><h2>Aisle by aisle</h2><p>What's on our shelves. Pick an aisle to see popular models, or call for live quantities on any part number.</p></div>
+    <div class="g-aisles">
+      {% for c in cats %}
+      <a class="g-aisle" href="{{ c.slug }}.html">
+        <div class="g-atop"><span>Aisle</span><b>{{ 'ABCDEFG'[loop.index0] }}</b></div>
+        <img src="../assets/tiles/{{ c.tile }}.jpg" alt="">
+        <div class="g-abody"><h3>{{ c.long }}</h3><p>{{ c.short }}</p></div>
+        <div class="g-afoot"><span>{{ c.brands.split(' · ')[0] }}{% if ' · ' in c.brands %} +{{ c.brands.split(' · ')|length - 1 }}{% endif %}</span><b>● {% if c.slug in ['computers','mobiles'] %}On order{% else %}In stock{% endif %}</b></div>
+      </a>
+      {% endfor %}
+      <a class="g-aisle" href="contact.html?need={{ 'Microsoft licences'|urlencode }}">
+        <div class="g-atop"><span>Aisle</span><b>H</b></div>
+        <img src="../assets/tiles/original.jpg" alt="">
+        <div class="g-abody"><h3>Software licences</h3><p>Genuine Microsoft Windows, Office and OS licences.</p></div>
+        <div class="g-afoot"><span>Microsoft</span><b>● Same day</b></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section g-conv">
+  <div class="wrap">
+    <div class="g-sh"><h2>How it ships</h2><p>From your message to your desk, usually inside a working day across Mumbai.</p></div>
+    <div class="g-steps">
+      <div class="g-step"><div class="g-box"><span>1</span></div><h3>Send the list</h3><p>Models and quantities by phone, email or the form below.</p></div>
+      <div class="g-step"><div class="g-box"><span>2</span></div><h3>Get the quote</h3><p>Pricing and live availability, usually within hours.</p></div>
+      <div class="g-step"><div class="g-box"><span>3</span></div><h3>We pick &amp; pack</h3><p>Pulled from the nearest of our four godowns, OEM-sealed.</p></div>
+      <div class="g-step"><div class="g-box"><span>4</span></div><h3>Delivered</h3><p>To your door with a GST invoice and full warranty.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap g-crate-wrap">
+    <div>
+      <div class="g-sh" style="margin-bottom:20px"><h2>Every box is the real thing.</h2></div>
+      <p style="font-size:20px;max-width:520px;font-weight:500">We're an authorised distributor for HP, Canon, Brother, Xerox, Samsung, Microsoft and Seagate. Every product carries the manufacturer's warranty, and Goldline stands behind it too.</p>
+      <p style="margin-top:24px"><a class="btn btn-ghost" href="why-original.html">Why originals →</a></p>
+    </div>
+    <div class="g-crate">
+      <div class="g-stamp">Rejected</div>
+      <ul><li>Compatibles <em>Never stocked</em></li><li>Refills <em>Never stocked</em></li><li>Refurbished <em>Never stocked</em></li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="g-sh"><h2>Brands on our shelves</h2><p>Authorised distribution, straight from the makers.</p></div>
+    {{ ui.brand_row(site, theme.brand_variant) }}
+  </div>
+</section>
+
+<section class="section g-quote" id="quote">
+  <div class="wrap">
+    <div class="g-sh"><h2>Load the order</h2><p>Tick what you need, add model numbers, and we'll come back with a price.</p></div>
+    <div class="g-qgrid">
+      <div class="g-checks" id="g-checks">
+        {% for c in cats %}<label><input type="checkbox" value="{{ c.long }}">{{ c.title }}</label>{% endfor %}
+        <label><input type="checkbox" value="Software licences">Licences</label>
+      </div>
+      {{ ui.enquiry_form(site) }}
+    </div>
+  </div>
+</section>
+<script>
+document.querySelectorAll('#g-checks input').forEach(function(cb){cb.addEventListener('change',function(){
+  var picked=[].slice.call(document.querySelectorAll('#g-checks input:checked')).map(function(x){return x.value});
+  var sel=document.getElementById('f-need'); if(sel){sel.value=picked.length>1?'Several categories':''; }
+  var ta=document.getElementById('f-items'); if(ta){var base=ta.value.replace(/^Categories:.*\n?/,''); ta.value=(picked.length?'Categories: '+picked.join(', ')+'\n':'')+base;}
+})});
+</script>
+{% endblock %}

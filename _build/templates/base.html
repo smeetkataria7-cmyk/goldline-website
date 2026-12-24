@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }} · Goldline I Tech Solutions, Mumbai</title>
+<meta name="description" content="Authorised distributor of original HP, Canon, Brother, Xerox, Samsung, Microsoft and Seagate products in Mumbai since 1993. No compatibles, no refills, no refurbished.">
+<link rel="icon" href="../assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="{{ theme.fonts }}" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page-{{ page|replace('.html','') }}">
+{% include '_topbar.html' %}
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Goldline home"><img src="../assets/{{ theme.logo }}" alt="Goldline" width="160" height="39"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><b>Menu</b></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        {% for href, label in nav %}
+          {% if href == 'products.html' %}
+          <li class="has-sub {% if page == 'products.html' or cat is defined %}active{% endif %}">
+            <a href="products.html">{{ label }}</a>
+            <ul class="sub">
+              {% for c in cats %}<li><a href="{{ c.slug }}.html">{{ c.long }}</a></li>{% endfor %}
+            </ul>
+          </li>
+          {% else %}
+          <li {% if page == href %}class="active"{% endif %}><a href="{{ href }}">{{ label }}</a></li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+      <a class="btn btn-primary nav-cta" href="contact.html">{{ theme.cta }}</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="f-brand">
+      <a href="index.html"><img src="../assets/{{ theme.footer_logo }}" alt="Goldline" width="150" height="36"></a>
+      <p>{{ site.legal }}. Authorised distributor of original IT products in Mumbai since {{ site.founded }}.</p>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <ul>{% for c in cats %}<li><a href="{{ c.slug }}.html">{{ c.long }}</a></li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="why-original.html">Why original</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="contact.html">Request a quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <address>{{ site.address|join('<br>'|safe) }}</address>
+      <p><a href="tel:{{ site.board_tel }}">{{ site.board }}</a><br><a href="tel:{{ site.mobile_tel }}">{{ site.mobile }}</a><br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© {{ site.legal }}</span>
+    <span>Originals only · Est. {{ site.founded }} · Tardeo, Mumbai</span>
+  </div>
+  {% include '_after_footer.html' %}
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

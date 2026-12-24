@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% import '_parts.html' as ui %}
+{% block content %}
+{{ ui.page_hero('Our clients', 'Banks, corporates and growing businesses across Mumbai trust Goldline for genuine IT supplies, and most of them stay for years.', eyebrow='Testimonials') }}
+
+<section class="section">
+  <div class="wrap">
+    {{ ui.quotes(testimonials) }}
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head"><p class="eyebrow">How we work</p><h2>From enquiry to delivery</h2></div>
+    <ol class="steps">
+      <li><b>Enquiry</b><span>Send your requirement by phone, email or our form.</span></li>
+      <li><b>Quotation</b><span>Competitive pricing with live availability.</span></li>
+      <li><b>Confirmation</b><span>We lock prices and reserve stock.</span></li>
+      <li><b>Dispatch</b><span>Picked from the nearest of our four godowns.</span></li>
+      <li><b>Support</b><span>Warranty backed by the OEM and by Goldline.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {{ ui.stats(site) }}
+  </div>
+</section>
+
+{{ ui.cta_band('Become a Goldline client', 'Start with a small order, as many of our clients did, and see the difference for yourself.') }}
+{% endblock %}
